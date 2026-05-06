@@ -1,0 +1,4293 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+#
+# Translators:
+# Armstrong Yan <yanqiangsdu@gmail.com>, 2016
+# Binbin Zhang <pt0079@gmail.com>, 2016
+# D X <xiaodinghoney@gmail.com>, 2021
+# Harold <pxduharold@126.com>, 2018
+# Jay Luo <15190010740@163.com>, 2018
+# rge <roland@geider.net>, 2016
+# Sky Lothar <allothar@gmail.com>, 2016
+msgid ""
+msgstr ""
+"Project-Id-Version: wger Workout Manager\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-10 10:20+0000\n"
+"PO-Revision-Date: 2026-01-31 16:01+0000\n"
+"Last-Translator: youkarin <svyoukarin@gmail.com>\n"
+"Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
+"projects/wger/web/zh_Hans/>\n"
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.16-dev\n"
+
+#: config/models/gym_config.py:46 gym/templates/gym/list.html:56
+msgid "Default gym"
+msgstr "預設健身房"
+
+#: config/models/gym_config.py:48
+msgid ""
+"Select the default gym for this installation. This will assign all new "
+"registered users to this gym and update all existing users without a gym."
+msgstr ""
+"選擇預設健身房。所有新註冊使用者及沒有新增健身房的已註冊使用者會加入此預設健身"
+"房。"
+
+#: config/views/gym_config.py:42 core/templates/language/view.html:64
+#: core/templates/license/list.html:17
+#: core/templates/repetition_unit/list.html:18
+#: core/templates/user/overview.html:207 core/templates/user/overview.html:470
+#: core/templates/weight_unit/list.html:18
+#: exercises/templates/categories/admin-overview.html:17
+#: exercises/templates/equipment/admin-overview.html:17
+#: exercises/templates/muscles/admin-overview.html:16
+#: gallery/views/images.py:100 gym/templates/admin_notes/list.html:31
+#: gym/templates/contract/list.html:30 gym/templates/contract/view.html:106
+#: gym/templates/contract_option/list.html:29
+#: gym/templates/contract_type/list.html:30 gym/templates/document/list.html:38
+#: gym/templates/gym/list.html:19 gym/templates/gym/list.html:48
+#: gym/templates/gym/member_list.html:94 gym/templates/gym/member_list.html:152
+#: gym/templates/gym/member_list.html:190
+#: nutrition/templates/ingredient/view.html:205
+#: nutrition/templates/ingredient/view.html:248
+msgid "Edit"
+msgstr "編輯"
+
+#: core/forms.py:89 core/templates/navigation.html:268
+#: core/templates/navigation.html:275 core/templates/user/login.html:4
+#: core/templates/user/registration_sidebar.html:12
+#: software/templates/features.html:82 software/templates/features.html:448
+msgid "Login"
+msgstr "登入"
+
+#: core/forms.py:128 core/forms.py:242 gym/views/export.py:61
+#: gym/views/gym.py:217
+msgid "First name"
+msgstr "名字"
+
+#: core/forms.py:129 core/forms.py:243 core/templates/user/overview.html:287
+#: gym/views/export.py:62 gym/views/gym.py:217
+msgid "Last name"
+msgstr "姓氏"
+
+#: core/forms.py:131 core/forms.py:208 core/templates/user/overview.html:291
+#: gym/models/contract.py:256 gym/models/gym.py:58
+#: gym/templates/contract/view.html:77 gym/templates/gym/member_list.html:116
+#: gym/templates/gym/new_user.html:30 gym/views/export.py:60
+#: mailer/templates/mailer/gym/form.html:4
+#: mailer/templates/mailer/gym/overview.html:4
+#: mailer/templates/mailer/gym/preview.html:4
+msgid "Email"
+msgstr "郵件"
+
+#: core/forms.py:132
+msgid "Used for password resets and, optionally, e-mail reminders."
+msgstr "用來重設密碼和郵件提醒，如果你選擇了郵件提醒。"
+
+#: core/forms.py:136 core/models/profile.py:222
+#: gym/templates/gym/new_user.html:38
+msgid "Date of Birth"
+msgstr "生日"
+
+#: core/forms.py:175
+msgid "Personal data"
+msgstr "個人資料"
+
+#: core/forms.py:187
+msgid "Workout reminders"
+msgstr "健身提醒"
+
+#: core/forms.py:194
+msgid "Other settings"
+msgstr "其它設定"
+
+#: core/forms.py:202 core/views/user.py:630 core/views/user.py:654
+#: core/views/user.py:668 gym/forms.py:73 utils/generic_views.py:137
+msgid "Save"
+msgstr "儲存"
+
+#: core/forms.py:209
+msgid "Used for password resets and, optionally, email reminders."
+msgstr "用來重設密碼和郵件提醒，如果你選擇了郵件提醒。"
+
+#: core/forms.py:238
+msgid "This e-mail address is already in use."
+msgstr "這個郵件地址已經被註冊過了。"
+
+#: core/forms.py:259 gym/templates/gym/new_user.html:26
+#: gym/templates/gym/reset_user_password.html:24 gym/views/gym.py:217
+msgid "Password"
+msgstr "密碼"
+
+#: core/forms.py:261
+msgid "Please enter your current password."
+msgstr "請輸入你的原密碼。"
+
+#: core/forms.py:270 core/templates/language/view.html:70
+#: core/templates/license/list.html:21
+#: core/templates/repetition_unit/list.html:22
+#: core/templates/user/overview.html:236
+#: core/templates/weight_unit/list.html:22
+#: exercises/templates/categories/admin-overview.html:21
+#: exercises/templates/equipment/admin-overview.html:21
+#: exercises/templates/muscles/admin-overview.html:20
+#: gym/templates/admin_notes/list.html:37
+#: gym/templates/contract_option/list.html:35
+#: gym/templates/contract_type/list.html:36 gym/templates/document/list.html:46
+#: gym/templates/gym/list.html:23 nutrition/templates/ingredient/view.html:209
+#: nutrition/templates/ingredient/view.html:254
+msgid "Delete"
+msgstr "刪除"
+
+#: core/forms.py:279
+msgid "Invalid password"
+msgstr "密碼無效"
+
+#: core/forms.py:291 core/forms.py:349
+msgid "The form is secured with reCAPTCHA"
+msgstr "該表格由 reCAPTCHA 保護"
+
+#: core/forms.py:312 core/forms.py:339 core/templates/navigation.html:269
+#: core/templates/navigation.html:282 core/templates/template.html:113
+#: core/templates/user/login.html:21 core/views/user.py:293
+#: software/templates/features.html:87 software/templates/features.html:442
+msgid "Register"
+msgstr "註冊"
+
+#: core/forms.py:360 weight/templates/import_csv_form.html:9
+msgid "Submit"
+msgstr "提交"
+
+#: core/models/language.py:31 core/templates/language/view.html:21
+msgid "Language short name"
+msgstr "語言縮寫"
+
+#: core/models/language.py:39 core/templates/language/view.html:22
+msgid "Language full name"
+msgstr "語言全稱"
+
+#: core/models/language.py:45 core/templates/language/view.html:23
+msgid "Language full name in English"
+msgstr "語言 全拼姓名"
+
+#: core/models/license.py:29
+msgid "Full name"
+msgstr "全稱"
+
+#: core/models/license.py:31
+msgid ""
+"If a license has been localized, e.g. the Creative Commons licenses for the "
+"different countries, add them as separate entries here."
+msgstr ""
+"如果一個許可證已經本地化，例如，不同國家的 \"知識共享 \"許可證，請將它們作為"
+"單獨的條目新增到這裡。"
+
+#: core/models/license.py:40
+msgid "Short name, e.g. CC-BY-SA 3"
+msgstr "縮略名，例如，CC-BY-SA 3"
+
+#: core/models/license.py:45
+msgid "Link"
+msgstr "連結"
+
+#: core/models/license.py:46
+msgid "Link to license text or other information"
+msgstr "指向許可協議文本和其他資訊的連結"
+
+#: core/models/profile.py:60
+#, python-format
+msgid "%(birthdate)s is not a valid birthdate"
+msgstr "%(birthdate)s不是一個有效的出生日期"
+
+#: core/models/profile.py:69
+msgid "Male"
+msgstr "男"
+
+#: core/models/profile.py:70
+msgid "Female"
+msgstr "女"
+
+#: core/models/profile.py:77
+msgid "Low"
+msgstr "低"
+
+#: core/models/profile.py:78
+msgid "Medium"
+msgstr "中"
+
+#: core/models/profile.py:79
+msgid "High"
+msgstr "高"
+
+#: core/models/profile.py:85
+msgid "Metric (kilogram)"
+msgstr "公制(千克)"
+
+#: core/models/profile.py:86
+msgid "Imperial (pound)"
+msgstr "英制(磅)"
+
+#: core/models/profile.py:119
+msgid "Show exercise comments"
+msgstr "顯示健身專案的評論"
+
+#: core/models/profile.py:120
+msgid "Check to show exercise comments on the workout view"
+msgstr "勾選用來在健身版塊顯示該健身專案的評論"
+
+#: core/models/profile.py:130
+msgid "Also use ingredients in English"
+msgstr "使用食譜時用英文顯示"
+
+#: core/models/profile.py:132
+msgid ""
+"Check to also show ingredients in English while creating\n"
+"a nutritional plan. These ingredients are extracted from a list provided\n"
+"by the US Department of Agriculture. It is extremely complete, with around\n"
+"7000 entries, but can be somewhat overwhelming and make the search difficult."
+msgstr ""
+"勾選以在建立營養計劃時,使用英文來顯示食譜.\n"
+"這些食譜摘錄自美國農業部提供的食譜列表.它大概有7000多個食譜,\n"
+"這是極其完善的,但是,在某些程度上,\n"
+"也會讓人抓狂並且讓搜尋變得困難."
+
+#: core/models/profile.py:141
+msgid "Activate workout reminders"
+msgstr "啟用健身提醒"
+
+#: core/models/profile.py:143
+msgid ""
+"Check to activate automatic reminders for workouts. You need to provide a "
+"valid email for this to work."
+msgstr "勾選以啟用自動健身提醒功能.你需要提供一個有效的電子郵件方能使用."
+
+#: core/models/profile.py:152
+msgid "Remind before expiration"
+msgstr "健身過期前提醒"
+
+#: core/models/profile.py:153
+msgid "The number of days you want to be reminded before a workout expires."
+msgstr "在一個健身過期前你希望被提醒的天數。"
+
+#: core/models/profile.py:159
+msgid "Default duration of workouts"
+msgstr "預設的健身持續時間"
+
+#: core/models/profile.py:161
+msgid ""
+"Default duration in weeks of workouts not in a schedule. Used for email "
+"workout reminders."
+msgstr ""
+"預設每週的健身持續時間,需要注意,這不是日程的健身持續時間.健身的郵件提醒中會使"
+"用這項內容."
+
+#: core/models/profile.py:179
+msgid "Notification language"
+msgstr "通知語言"
+
+#: core/models/profile.py:181
+msgid ""
+"Language to use when sending you email notifications, e.g. email reminders "
+"for workouts. This does not affect the language used on the website."
+msgstr ""
+"傳送給你電子郵件通知,包括健身的郵件提醒等所使用的語言.這不會影響到網站使用的"
+"語言."
+
+#: core/models/profile.py:214 gym/views/export.py:64
+msgid "Age"
+msgstr "年齡"
+
+#: core/models/profile.py:230
+msgid "Height (cm)"
+msgstr "身高(cm)"
+
+#: core/models/profile.py:247
+msgid "Hours of sleep"
+msgstr "睡眠時長"
+
+#: core/models/profile.py:248
+msgid "The average hours of sleep per day"
+msgstr "每日平均睡眠時長"
+
+#: core/models/profile.py:257
+msgid "Work"
+msgstr "工作"
+
+#: core/models/profile.py:258 core/models/profile.py:300
+msgid "Average hours per day"
+msgstr "每日平均時長"
+
+#: core/models/profile.py:267 core/models/profile.py:288
+#: core/models/profile.py:309
+msgid "Physical intensity"
+msgstr "活動強度"
+
+#: core/models/profile.py:268 core/models/profile.py:289
+#: core/models/profile.py:310
+msgid "Approximately"
+msgstr "大約"
+
+#: core/models/profile.py:278
+msgid "Sport"
+msgstr "運動"
+
+#: core/models/profile.py:279
+msgid "Average hours per week"
+msgstr "每週平均時長"
+
+#: core/models/profile.py:299
+msgid "Free time"
+msgstr "自由時間"
+
+#: core/models/profile.py:320 nutrition/templates/rate/form.html:67
+msgid "Total daily calories"
+msgstr "每日總卡路里"
+
+#: core/models/profile.py:321
+msgid "Total caloric intake, including e.g. any surplus"
+msgstr "總卡路里攝取量，包括例如：任何過量的卡路里"
+
+#: core/models/profile.py:333
+msgid "Weight unit"
+msgstr "重量單位"
+
+#: core/models/profile.py:341
+msgid "Allow external access"
+msgstr "允許外部訪問"
+
+#: core/models/profile.py:343
+msgid ""
+"Allow external users to access your workouts and logs in a read-only mode. "
+"You need to set this before you can share links e.g. to social media."
+msgstr ""
+"允許外網使用者以只讀模式訪問你的健身和日誌等資料.在你分享連結到社交媒體之前,你"
+"需要勾選這個選項."
+
+#: core/models/profile.py:352
+msgid "Automatic reminders for weight entries"
+msgstr "為體重記錄建立自動提醒"
+
+#: core/models/profile.py:353
+msgid "Number of days after the last weight entry (enter 0 to deactivate)"
+msgstr "最後一次體重記錄之後經過的天數(輸入0關閉提醒)"
+
+#: core/models/profile.py:379
+msgid "Enable trophies"
+msgstr "開啟獎盃"
+
+#: core/models/profile.py:380
+msgid "Enable or disable the trophy system for this user"
+msgstr "啟用或停用此使用者的獎盃系統"
+
+#: core/models/profile.py:457
+msgid "The sum of all hours has to be 24"
+msgstr "所有時長的和應該是24"
+
+#: core/models/rep_unit.py:32 i18n.tpl:30
+msgid "Repetitions"
+msgstr "重複次數"
+
+#: core/models/rep_unit.py:33 core/templates/user/overview.html:82
+#: exercises/templates/history/overview.html:30
+msgid "Time"
+msgstr "時間"
+
+#: core/models/rep_unit.py:34
+#, fuzzy
+#| msgid "Resistance band"
+msgid "Distance"
+msgstr "彈力帶"
+
+#: core/models/rep_unit.py:47 core/models/weight_unit.py:42
+#: core/templates/user/overview.html:283 core/views/user.py:605
+#: exercises/models/muscle.py:36 gym/models/contract.py:52
+#: gym/models/contract.py:103 gym/models/gym.py:46
+#: gym/models/user_document.py:84 gym/templates/contract/view.html:50
+#: gym/templates/gym/member_list.html:28 gym/templates/gym/member_list.html:108
+#: gym/views/gym.py:158 nutrition/templates/ingredient/view.html:192
+msgid "Name"
+msgstr "名稱"
+
+#: core/models/rep_unit.py:53
+#, fuzzy
+#| msgid "Unit"
+msgid "Unit Type"
+msgstr "單元"
+
+#: core/models/rep_unit.py:54
+msgid "The type of unit (repetitions, time, or distance)"
+msgstr ""
+
+#: core/templates/403.html:4
+msgid "Forbidden!"
+msgstr "禁止!"
+
+#: core/templates/403.html:7
+msgid "You are not allowed to access this page"
+msgstr "您無權訪問該頁面"
+
+#: core/templates/404.html:4
+msgid "Page not found"
+msgstr "找不到頁面"
+
+#: core/templates/404.html:7
+msgid "The page you requested does not exist."
+msgstr "你請求的頁面不存在."
+
+#: core/templates/500.html:4 core/templates/template_no_context.html:36
+msgid "An error occurred"
+msgstr "發生錯誤"
+
+#: core/templates/500.html:8
+msgid ""
+"There was an error on the server while processing your request. Try "
+"refreshing your browser and if that doesn't help, please try again at a "
+"later time. If the problem persists, you can seek help in ways listed below:"
+msgstr ""
+"伺服器在處理您的請求時出現錯誤。嘗試重新整理您的瀏覽器，如果沒有幫助，請稍後再"
+"試。如果問題仍然存在，您可以透過以下方式尋求幫助："
+
+#: core/templates/account/email/email_confirmation_message.html:81
+msgid "Almost there!"
+msgstr ""
+
+#: core/templates/account/email/email_confirmation_message.html:85
+#, fuzzy, python-format
+#| msgid ""
+#| "You're receiving this e-mail because you requested a password reset for "
+#| "your user account at %(site_name)s."
+msgid ""
+"You're receiving this email because the user \"%(user_display)s\" has given "
+"your email address to register an account on %(site_domain)s."
+msgstr ""
+"你收到這封郵件是因為你在%(site_name)s站點為你的賬戶提交了重置密碼的請求。"
+
+#: core/templates/account/email/email_confirmation_message.html:93
+msgid ""
+"Your email verification code is listed below. Please enter it in your open "
+"browser window."
+msgstr ""
+
+#: core/templates/account/email/email_confirmation_message.html:100
+#, fuzzy
+#| msgid "Please click the following link to confirm your email: %(link)s"
+msgid "Please click the button below to confirm your email address."
+msgstr "請點選以下連線以確認您的郵箱：%(link)s"
+
+#: core/templates/account/email/email_confirmation_message.html:106
+#, fuzzy
+#| msgid "Unverified email"
+msgid "Confirm email"
+msgstr "未驗證的郵箱"
+
+#: core/templates/account/email/email_confirmation_message.html:110
+#, python-format
+msgid ""
+"The link is valid for %(expire_hours)s hours (until %(date)s, %(time)s). You "
+"can request a new one from your profile settings."
+msgstr ""
+
+#: core/templates/account/email/email_confirmation_message.html:116
+msgid "If the button doesn't work, copy and paste this link into your browser:"
+msgstr ""
+
+#: core/templates/account/email/email_confirmation_message.html:125
+msgid "the wger Team"
+msgstr "維格小組"
+
+#: core/templates/base.html:10
+#, python-format
+msgid ""
+"You are browsing the site as the user \"%(current_user)s\", all actions are "
+"performed on their data."
+msgstr ""
+"您正以使用者 “%(current_user)s” 的身份瀏覽本網站，所有操作均基於該使用者的資料執"
+"行。"
+
+#: core/templates/base.html:15 core/templates/base_wide.html:12
+#, python-format
+msgid "Back to \"%(target)s\""
+msgstr "返回到\"%(target)s\""
+
+#: core/templates/base_wide.html:7
+#, python-format
+msgid ""
+"You are\n"
+"                browsing the site as the user \"%(current_user)s\", all "
+"actions are performed on\n"
+"                their data.\n"
+"            "
+msgstr ""
+"您正以\n"
+"\"%(current_user)s\" 的身份瀏覽本網站，所有操作均基於\n"
+"該使用者的資料執行。\n"
+"            "
+
+#: core/templates/delete.html:4
+msgid "Are you sure you want to delete this? This action cannot be undone."
+msgstr "你確定要刪除這條記錄？刪除動作是不可撤銷的。"
+
+#: core/templates/language/overview.html:4 core/templates/navigation.html:341
+msgid "Languages"
+msgstr "語言"
+
+#: core/templates/language/overview.html:22
+msgid "Nothing found."
+msgstr "未找到匹配項。"
+
+#: core/templates/language/overview.html:22
+#: nutrition/templates/ingredient/overview.html:43
+msgid "Add one now."
+msgstr "現在就新增一個。"
+
+#: core/templates/language/overview.html:34 core/templates/license/list.html:43
+#: core/templates/repetition_unit/list.html:44
+#: core/templates/user/overview.html:347 core/templates/user/overview.html:387
+#: core/templates/user/overview.html:425
+#: core/templates/weight_unit/list.html:46 core/views/languages.py:77
+#: core/views/license.py:66 core/views/repetition_units.py:76
+#: core/views/weight_units.py:66
+#: exercises/templates/categories/admin-overview.html:40
+#: exercises/templates/equipment/admin-overview.html:39
+#: exercises/templates/muscles/admin-overview.html:40
+#: gallery/views/images.py:63 gym/templates/admin_notes/list.html:64
+#: gym/templates/contract/list.html:69
+#: gym/templates/contract_option/list.html:65
+#: gym/templates/contract_type/list.html:66 gym/templates/document/list.html:78
+#: gym/templates/gym/member_list.html:228
+#: gym/templates/gym/member_list.html:264
+#: gym/templates/gym/member_list.html:303
+#: mailer/templates/mailer/gym/overview.html:43
+#: nutrition/templates/ingredient/overview.html:97
+msgid "Add"
+msgstr "新增"
+
+#: core/templates/language/view.html:61 core/templates/user/api_key.html:41
+#: core/templates/user/preferences.html:50 gym/models/contract.py:203
+#: gym/templates/contract/view.html:41 gym/templates/gym/member_list.html:270
+#: nutrition/templates/ingredient/view.html:245
+msgid "Options"
+msgstr "選項"
+
+#: core/templates/license/list.html:4
+msgid "License list"
+msgstr "許可協議列表"
+
+#: core/templates/license/list.html:30
+#: core/templates/repetition_unit/list.html:32
+#: core/templates/user/overview.html:107 core/templates/user/overview.html:139
+#: core/templates/user/overview.html:188 core/templates/user/overview.html:368
+#: core/templates/user/overview.html:407 core/templates/user/overview.html:451
+#: core/templates/weight_unit/list.html:32
+#: exercises/templates/categories/admin-overview.html:30
+#: exercises/templates/equipment/admin-overview.html:30
+#: exercises/templates/muscles/admin-overview.html:29
+#: gym/templates/admin_notes/list.html:50 gym/templates/contract/list.html:57
+#: gym/templates/contract_option/list.html:52
+#: gym/templates/contract_type/list.html:53 gym/templates/document/list.html:64
+#: gym/templates/gym/list.html:32 gym/templates/gym/member_list.html:248
+#: gym/templates/gym/member_list.html:284
+#: gym/templates/gym/member_list.html:321
+#: mailer/templates/mailer/gym/overview.html:30
+msgid "Nothing found"
+msgstr "沒有找到任何內容"
+
+#: core/templates/misc/about.html:4 core/templates/template.html:150
+msgid "Imprint"
+msgstr "版本說明"
+
+#: core/templates/navigation.html:28 software/templates/features.html:458
+msgid "Training"
+msgstr "訓練"
+
+#: core/templates/navigation.html:36 core/templates/user/overview.html:28
+msgid "Routines"
+msgstr "訓練計劃"
+
+#: core/templates/navigation.html:44 core/templates/user/overview.html:73
+msgid "Calendar"
+msgstr "日曆"
+
+#: core/templates/navigation.html:53
+msgid "Measurements"
+msgstr "測量"
+
+#: core/templates/navigation.html:64 gallery/templates/images/overview.html:6
+msgid "Gallery"
+msgstr "畫廊"
+
+#: core/templates/navigation.html:74 core/templates/navigation.html:400
+#: trophies/templates/trophies/overview.html:7
+msgid "Trophies"
+msgstr "獎盃"
+
+#: core/templates/navigation.html:79
+msgid "Workout templates"
+msgstr "健身模板"
+
+#: core/templates/navigation.html:86
+msgid "Your templates"
+msgstr "你的模板"
+
+#: core/templates/navigation.html:95
+msgid "Public templates"
+msgstr "公共模板"
+
+#: core/templates/navigation.html:103 software/templates/features.html:51
+#: software/templates/features.html:480
+msgid "Exercises"
+msgstr "練習"
+
+#: core/templates/navigation.html:109 core/templates/navigation.html:336
+msgid "Administration"
+msgstr "管理"
+
+#: core/templates/navigation.html:113
+msgid "Exercise edit history"
+msgstr "訓練變更記錄"
+
+#: core/templates/navigation.html:119
+msgid "Equipment"
+msgstr "器材"
+
+#: core/templates/navigation.html:125
+msgid "Muscles"
+msgstr "肌肉"
+
+#: core/templates/navigation.html:131
+#: exercises/templates/categories/admin-overview.html:4
+msgid "Categories"
+msgstr "類別"
+
+#: core/templates/navigation.html:146 software/templates/features.html:468
+msgid "Nutrition"
+msgstr "營養"
+
+#: core/templates/navigation.html:154 core/templates/user/overview.html:147
+msgid "Nutrition plans"
+msgstr "營養計劃"
+
+#: core/templates/navigation.html:163
+msgid "BMI calculator"
+msgstr "BMI 計算器"
+
+#: core/templates/navigation.html:172 nutrition/templates/rate/form.html:18
+msgid "Daily calories calculator"
+msgstr "每日卡路里計算器"
+
+#: core/templates/navigation.html:178
+#: nutrition/templates/ingredient/overview.html:10
+msgid "Ingredient overview"
+msgstr "食譜總覽"
+
+#: core/templates/navigation.html:193 software/templates/features.html:463
+msgid "Body weight"
+msgstr "體重"
+
+#: core/templates/navigation.html:200 core/templates/user/overview.html:117
+msgid "Weight overview"
+msgstr "體重總覽"
+
+#: core/templates/navigation.html:214
+msgid "About this software"
+msgstr "關於軟體"
+
+#: core/templates/navigation.html:220 software/templates/about_us.html:5
+msgid "Support & Get Involved"
+msgstr "支援與參與"
+
+#: core/templates/navigation.html:226 software/templates/features.html:528
+msgid "REST API"
+msgstr "REST API"
+
+#: core/templates/navigation.html:232 utils/models.py:45
+msgid "License"
+msgstr "許可協議"
+
+#: core/templates/navigation.html:238
+msgid "Developer documentation"
+msgstr "開發者文件"
+
+#: core/templates/navigation.html:245
+msgid "Get the code"
+msgstr "獲取原始碼"
+
+#: core/templates/navigation.html:252 core/templates/template.html:202
+#: software/templates/features.html:614
+msgid "Translate"
+msgstr "翻譯"
+
+#: core/templates/navigation.html:289 core/templates/user/login.html:30
+msgid "Reset password"
+msgstr "重設密碼"
+
+#: core/templates/navigation.html:298 core/templates/navigation.html:326
+msgid "Logout"
+msgstr "退出"
+
+#: core/templates/navigation.html:317
+msgid "My preferences"
+msgstr "我的首選項"
+
+#: core/templates/navigation.html:349
+msgid "Licenses"
+msgstr "許可協議"
+
+#: core/templates/navigation.html:357
+#: core/templates/repetition_unit/list.html:4
+msgid "Repetition units"
+msgstr "重複單元"
+
+#: core/templates/navigation.html:365 core/templates/weight_unit/list.html:4
+#: nutrition/templates/ingredient/view.html:182
+msgid "Weight units"
+msgstr "重量單位"
+
+#: core/templates/navigation.html:373 core/templates/user/list.html:4
+msgid "User list"
+msgstr "使用者列表"
+
+#: core/templates/navigation.html:379
+msgid "Gyms"
+msgstr "健身房"
+
+#: core/templates/registration/password_reset_complete.html:4
+msgid "Password reset complete"
+msgstr "密碼重置完成"
+
+#: core/templates/registration/password_reset_complete.html:8
+msgid "Your password has been set.  You may go ahead and log in now."
+msgstr "你的密碼已經重置.你現在可以繼續登入."
+
+#: core/templates/registration/password_reset_complete.html:10
+msgid "Log in"
+msgstr "登入"
+
+#: core/templates/registration/password_reset_done.html:4
+msgid "Password reset successful"
+msgstr "密碼重置成功"
+
+#: core/templates/registration/password_reset_done.html:8
+msgid ""
+"We've e-mailed you instructions for setting your password to the e-mail "
+"address you submitted. You should be receiving it shortly."
+msgstr ""
+"我們已經透過你提供的郵件傳送給你如何重置密碼的步驟.你應該馬上就可以收到了."
+
+#: core/templates/registration/password_reset_email.html:2
+#, python-format
+msgid ""
+"You're receiving this e-mail because you requested a password reset for your "
+"user account at %(site_name)s."
+msgstr ""
+"你收到這封郵件是因為你在%(site_name)s站點為你的賬戶提交了重置密碼的請求。"
+
+#: core/templates/registration/password_reset_email.html:4
+msgid "Please go to the following page and choose a new password:"
+msgstr "請前往以下連結,然後選擇一個新的密碼:"
+
+#: core/templates/registration/password_reset_email.html:9
+msgid "Your username, in case you've forgotten:"
+msgstr "你的使用者名稱,防止你已經忘記:"
+
+#: core/templates/registration/password_reset_email.html:11
+msgid "Thanks for using our site!"
+msgstr "感謝使用我們的網站！"
+
+#: core/templates/registration/password_reset_email.html:13
+#, python-format
+msgid "The %(site_name)s team"
+msgstr "%(site_name)s 團隊"
+
+#: core/templates/tags/pagination.html:7 core/templates/tags/pagination.html:12
+msgid "previous"
+msgstr "前"
+
+#: core/templates/tags/pagination.html:33
+#: core/templates/tags/pagination.html:38
+msgid "next"
+msgstr "後"
+
+#: core/templates/template.html:86
+msgid "Close"
+msgstr "關閉"
+
+#: core/templates/template.html:102
+msgid ""
+"You are using a guest account, data entered will be deleted after a week."
+msgstr "你正在以訪客模式瀏覽,輸入的資料會在一週後刪除."
+
+#: core/templates/template.html:107
+msgid "Create some demo entries"
+msgstr "建立一些示例項"
+
+#: core/templates/template.html:155 software/templates/features.html:568
+#: software/templates/tos.html:7
+msgid "Terms of service"
+msgstr "服務條款"
+
+#: core/templates/template.html:181 software/templates/features.html:595
+msgid "Browser language"
+msgstr ""
+
+#: core/templates/template_features.html:46 software/templates/features.html:9
+msgid "Features"
+msgstr "特色"
+
+#: core/templates/user/api_key.html:4 core/templates/user/preferences.html:59
+msgid "API key"
+msgstr "API金鑰"
+
+#: core/templates/user/api_key.html:15
+msgid "Your API key"
+msgstr "你的API金鑰"
+
+#: core/templates/user/api_key.html:21
+msgid "You have no API key yet"
+msgstr "你現在還沒有API金鑰"
+
+#: core/templates/user/api_key.html:46
+msgid "Delete current API key and generate new one"
+msgstr "刪除當前API金鑰並生成一個新的"
+
+#: core/templates/user/api_key.html:49
+msgid "Generate new API key"
+msgstr "生成一個新的API金鑰"
+
+#: core/templates/user/api_key.html:55 software/templates/features.html:533
+msgid "Documentation"
+msgstr "文件"
+
+#: core/templates/user/delete_account.html:3
+#: core/templates/user/preferences.html:62
+msgid "Delete account"
+msgstr "刪除賬戶"
+
+#: core/templates/user/delete_account.html:9
+#: exercises/templates/history/overview.html:93
+msgid "Are you sure?"
+msgstr "你確定嗎？"
+
+#: core/templates/user/delete_account.html:14
+#, python-format
+msgid ""
+"This action will delete the user account \"%(username)s\".\n"
+"It will also  irrevocably remove all the data associated with it (workouts, "
+"logs, etc.)\n"
+"and can't be undone. "
+msgstr ""
+"這會刪除\"%(username)s\"的使用者賬戶。\n"
+"同時也會刪除所有和該賬戶關聯的資料(健身，日誌等)，\n"
+"並且不可撤銷。 "
+
+#: core/templates/user/login.html:17
+msgid "No account?"
+msgstr "沒有賬戶？"
+
+#: core/templates/user/login.html:26
+msgid "Forgot password?"
+msgstr "忘記密碼？"
+
+#: core/templates/user/overview.html:28 core/templates/user/overview.html:71
+#: core/templates/user/overview.html:115 core/templates/user/overview.html:147
+#: core/templates/user/overview.html:351 core/templates/user/overview.html:393
+#: core/templates/user/overview.html:429
+#, python-format
+msgid "last %(number)s"
+msgstr "最後%(number)s"
+
+#: core/templates/user/overview.html:30 core/templates/user/overview.html:149
+#: core/templates/user/overview.html:346 core/templates/user/overview.html:385
+#: core/templates/user/overview.html:424 gym/templates/gym/member_list.html:226
+#: gym/templates/gym/member_list.html:262
+#: gym/templates/gym/member_list.html:302
+msgid "Overview"
+msgstr "總覽"
+
+#: core/templates/user/overview.html:37 core/templates/user/overview.html:79
+#: core/templates/user/overview.html:123 core/templates/user/overview.html:155
+#: manager/helpers.py:88 software/templates/about_us.html:170
+#: weight/templates/import_csv_preview.html:13
+#: weight/templates/import_csv_preview.html:42 weight/views.py:54
+msgid "Date"
+msgstr "日期"
+
+#: core/templates/user/overview.html:38 core/templates/user/overview.html:156
+#: gym/models/contract.py:58 gym/models/contract.py:109
+msgid "Description"
+msgstr "目標"
+
+#: core/templates/user/overview.html:39
+msgid "Number of logs (days)"
+msgstr "日誌數（天）"
+
+#: core/templates/user/overview.html:40 core/views/user.py:606
+#: gym/templates/gym/email_inactive_members.html:4 gym/views/gym.py:158
+msgid "Last activity"
+msgstr "最後一次活動"
+
+#: core/templates/user/overview.html:61
+msgid "No workouts found."
+msgstr "沒有健身記錄。"
+
+#: core/templates/user/overview.html:71
+msgid "Log"
+msgstr "日誌"
+
+#: core/templates/user/overview.html:80
+msgid "General impression"
+msgstr "總體印象"
+
+#: core/templates/user/overview.html:81 core/templates/user/overview.html:393
+msgid "Notes"
+msgstr "備註"
+
+#: core/templates/user/overview.html:115 core/templates/user/overview.html:124
+#: manager/helpers.py:89 weight/templates/import_csv_preview.html:14
+#: weight/templates/import_csv_preview.html:43 weight/views.py:54
+msgid "Weight"
+msgstr "重量"
+
+#: core/templates/user/overview.html:157
+#: nutrition/templates/ingredient/view.html:52 nutrition/views/plan.py:244
+msgid "Energy"
+msgstr "能量"
+
+#: core/templates/user/overview.html:158
+#: nutrition/templates/ingredient/view.html:59 nutrition/views/plan.py:250
+msgid "Protein"
+msgstr "蛋白質"
+
+#: core/templates/user/overview.html:159
+#: nutrition/templates/ingredient/view.html:65 nutrition/views/plan.py:258
+msgid "Carbohydrates"
+msgstr "碳水化合物"
+
+#: core/templates/user/overview.html:160
+#: nutrition/templates/ingredient/view.html:81 nutrition/views/plan.py:272
+msgid "Fat"
+msgstr "脂肪"
+
+#: core/templates/user/overview.html:173
+#: nutrition/templates/ingredient/view.html:54
+msgid "kcal"
+msgstr "千卡"
+
+#: core/templates/user/overview.html:204 core/templates/user/overview.html:343
+#: core/templates/user/overview.html:382 core/templates/user/overview.html:421
+#: core/templates/user/overview.html:466 gym/templates/gym/list.html:45
+#: gym/templates/gym/member_list.html:91 gym/templates/gym/member_list.html:149
+#: gym/templates/gym/member_list.html:187
+#: gym/templates/gym/member_list.html:223
+#: gym/templates/gym/member_list.html:259
+#: gym/templates/gym/member_list.html:299
+msgid "Actions"
+msgstr "操作"
+
+#: core/templates/user/overview.html:213
+msgid "Deactivate user"
+msgstr "非活躍使用者"
+
+#: core/templates/user/overview.html:217
+msgid "Activate user"
+msgstr "活躍使用者"
+
+#: core/templates/user/overview.html:226
+msgid "Reset user password"
+msgstr "重置使用者密碼"
+
+#: core/templates/user/overview.html:230 gym/templates/gym/member_list.html:30
+msgid "Roles"
+msgstr "角色"
+
+#: core/templates/user/overview.html:246
+msgid "Password reset confirmation"
+msgstr "密碼重置確認"
+
+#: core/templates/user/overview.html:250
+msgid "Do you really want to change this user&#39;s password?"
+msgstr "真的要修改使用者&#39;的密碼？"
+
+#: core/templates/user/overview.html:253
+#: exercises/templates/history/overview.html:106
+#: nutrition/templates/ingredient/view.html:148
+#: nutrition/templates/ingredient/view.html:160
+msgid "No"
+msgstr "否"
+
+#: core/templates/user/overview.html:254
+#: exercises/templates/history/overview.html:99
+#: nutrition/templates/ingredient/view.html:146
+#: nutrition/templates/ingredient/view.html:158
+msgid "Yes"
+msgstr "是"
+
+#: core/templates/user/overview.html:275 gym/templates/gym/member_list.html:105
+msgid "Details"
+msgstr "詳細"
+
+#: core/templates/user/overview.html:279 gym/views/export.py:57
+#: manager/helpers.py:89 nutrition/views/plan.py:150
+#: nutrition/views/plan.py:156
+msgid "Nr."
+msgstr "序號"
+
+#: core/templates/user/overview.html:301 gym/models/contract.py:287
+#: gym/models/gym.py:50 gym/templates/contract/view.html:75
+#: gym/templates/gym/member_list.html:112 gym/views/export.py:68
+msgid "Phone"
+msgstr "手機"
+
+#: core/templates/user/overview.html:305 gym/templates/contract/view.html:87
+#: gym/templates/gym/member_list.html:130
+msgid "Address"
+msgstr "地址"
+
+#: core/templates/user/overview.html:316
+msgid "Registered"
+msgstr "註冊時間"
+
+#: core/templates/user/overview.html:320
+msgid "Last login"
+msgstr "最後登入"
+
+#: core/templates/user/overview.html:325
+msgid "Status"
+msgstr "狀態"
+
+#: core/templates/user/overview.html:328
+msgid "Active"
+msgstr "活躍"
+
+#: core/templates/user/overview.html:330
+msgid "Inactive"
+msgstr "非活躍"
+
+#: core/templates/user/overview.html:351 gym/templates/contract/list.html:4
+#: gym/templates/gym/member_list.html:218
+msgid "Contracts"
+msgstr "合同"
+
+#: core/templates/user/overview.html:429 gym/templates/document/list.html:4
+msgid "Documents"
+msgstr "文件"
+
+#: core/templates/user/overview.html:436 gym/templates/document/list.html:33
+msgid "Download"
+msgstr "下載"
+
+#: core/templates/user/overview.html:477 gym/views/admin_config.py:44
+#: gym/views/admin_config.py:58 gym/views/user_config.py:46
+msgid "Configuration"
+msgstr "配置"
+
+#: core/templates/user/overview.html:480 gym/models/user_config.py:92
+msgid "Include in inactive overview"
+msgstr "包含在非活動概覽中"
+
+#: core/templates/user/overview.html:513
+#, python-format
+msgid "Admin login is only available for users in %(gym_name)s"
+msgstr "管理員登入許可權只對%(gym_name)s的使用者開放"
+
+#: core/templates/user/overview.html:517
+msgid "Log in as this user"
+msgstr "以該使用者登入"
+
+#: core/templates/user/preferences.html:4
+msgid "Preferences"
+msgstr "首選項"
+
+#: core/templates/user/preferences.html:19
+msgid "Verified email"
+msgstr "已驗證郵箱"
+
+#: core/templates/user/preferences.html:24
+msgid "Unverified email"
+msgstr "未驗證的郵箱"
+
+#: core/templates/user/preferences.html:26
+msgid "Send verification email"
+msgstr "傳送驗證郵件"
+
+#: core/templates/user/preferences.html:31
+msgid "You need to verify your email to contribute exercises"
+msgstr "您需要驗證您的郵箱來新增鍛鍊專案"
+
+#: core/templates/user/preferences.html:55 core/views/user.py:617
+msgid "Change password"
+msgstr "修改密碼"
+
+#: core/templates/user/registration_sidebar.html:8
+msgid "Already have an account?"
+msgstr "已有賬戶?"
+
+#: core/templatetags/wger_extras.py:142 i18n.tpl:39
+msgid "kg"
+msgstr "千克"
+
+#: core/templatetags/wger_extras.py:144
+#: nutrition/templates/ingredient/view.html:61
+#: nutrition/templates/ingredient/view.html:67
+#: nutrition/templates/ingredient/view.html:74
+#: nutrition/templates/ingredient/view.html:83
+#: nutrition/templates/ingredient/view.html:90
+#: nutrition/templates/ingredient/view.html:112
+#: nutrition/templates/ingredient/view.html:122
+msgctxt "weight unit, i.e. grams"
+msgid "g"
+msgstr "克"
+
+#: core/templatetags/wger_extras.py:147 i18n.tpl:40
+msgid "lb"
+msgstr "磅"
+
+#: core/templatetags/wger_extras.py:149
+msgctxt "weight unit, i.e. ounces"
+msgid "oz"
+msgstr "盎司"
+
+#: core/views/languages.py:88 exercises/views/categories.py:122
+#: exercises/views/equipment.py:103 exercises/views/muscles.py:99
+#: nutrition/views/ingredient.py:125
+msgid "Successfully deleted"
+msgstr "刪除成功"
+
+#: core/views/languages.py:96 core/views/license.py:103
+#: core/views/repetition_units.py:114 core/views/weight_units.py:115
+#: exercises/views/categories.py:128 exercises/views/muscles.py:106
+#: gallery/views/images.py:124 gym/views/admin_notes.py:196
+#: gym/views/document.py:206 gym/views/gym.py:481
+#: nutrition/views/ingredient.py:132
+#, python-brace-format
+msgid "Delete {0}?"
+msgstr "刪除 {0}?"
+
+#: core/views/languages.py:114 core/views/license.py:85
+#: core/views/repetition_units.py:96 core/views/user.py:480
+#: core/views/weight_units.py:86 exercises/views/categories.py:98
+#: exercises/views/equipment.py:81 exercises/views/muscles.py:87
+#: gym/views/admin_notes.py:161 gym/views/config.py:68
+#: gym/views/contract.py:186 gym/views/contract_option.py:123
+#: gym/views/contract_type.py:123 gym/views/document.py:171
+#: gym/views/gym.py:463 nutrition/views/ingredient.py:151
+#, python-brace-format
+msgid "Edit {0}"
+msgstr "編輯 {0}"
+
+#: core/views/misc.py:73
+msgid ""
+"We have created sample workout, workout schedules, weight logs, (body) "
+"weight and nutrition plan entries so you can better see what  this site can "
+"do. Feel free to edit or delete them!"
+msgstr ""
+"我們已經建立了健身示例，健身日程，體重日誌，(體)重和營養計劃條目等，透過這"
+"些，你可以更加深入瞭解到這個網站可以做到什麼    你可以隨意編輯或者刪除這些數"
+"據！"
+
+#: core/views/user.py:145
+#, python-brace-format
+msgid "Account \"{0}\" was successfully deleted"
+msgstr "賬戶\"{0}\"已經被成功刪除"
+
+#: core/views/user.py:287
+msgid "You were successfully registered"
+msgstr "你已成功註冊"
+
+#: core/views/user.py:357
+msgid "Settings successfully updated"
+msgstr "設定更新成功"
+
+#: core/views/user.py:396
+msgid "The user was successfully deactivated"
+msgstr "該使用者已經被成功置為非活躍"
+
+#: core/views/user.py:433
+msgid "The user was successfully activated"
+msgstr "該使用者已經被成功置為活躍"
+
+#: core/views/user.py:448
+msgid "Edit user"
+msgstr "編輯使用者"
+
+#: core/views/user.py:603 gym/templates/gym/member_list.html:26
+#: gym/views/gym.py:158
+msgid "ID"
+msgstr "ID"
+
+#: core/views/user.py:604 gym/forms.py:95 gym/templates/contract/view.html:55
+#: gym/templates/gym/member_list.html:27 gym/views/export.py:59
+#: gym/views/gym.py:158 gym/views/gym.py:217
+msgid "Username"
+msgstr "使用者名稱"
+
+#: core/views/user.py:607 gym/templates/gym/new_user.html:34
+#: gym/views/export.py:58 gym/views/gym.py:217
+msgid "Gym"
+msgstr "健身房"
+
+#: core/views/user.py:678
+#, python-format
+msgid "A verification email was sent to %(email)s"
+msgstr "一封驗證郵箱已傳送至 %(email)s"
+
+#: exercises/models/muscle.py:37
+msgid "In latin, e.g. \"Pectoralis major\""
+msgstr "拉丁語中的\"Pectoralis major\""
+
+#: exercises/models/muscle.py:47
+msgid "Alternative name"
+msgstr "別稱"
+
+#: exercises/models/muscle.py:48
+msgid "A more basic name for the muscle"
+msgstr "肌肉的基本名稱"
+
+#: exercises/models/video.py:52
+#, python-format
+msgid "Maximum file size is %(size)sMB."
+msgstr "最大檔案尺寸為 %(size)sMB."
+
+#: exercises/models/video.py:59 exercises/models/video.py:67
+msgid "File type is not supported"
+msgstr "不支援檔案型別"
+
+#: exercises/models/video.py:72
+msgid "File is not a valid video"
+msgstr "這不是一個有效的影片檔案"
+
+#: exercises/templates/equipment/admin-overview.html:4
+msgid "Equipment list"
+msgstr "器材列表"
+
+#: exercises/templates/history/overview.html:11
+msgid "Exercise admin history"
+msgstr "訓練管理歷史"
+
+#: exercises/templates/history/overview.html:27
+msgid "Action"
+msgstr "操作"
+
+#: exercises/templates/history/overview.html:28 gym/forms.py:58
+#: gym/templates/gym/email_inactive_members.html:4
+#: gym/templates/gym/new_user.html:22
+#: gym/templates/gym/reset_user_password.html:20
+msgid "User"
+msgstr "使用者"
+
+#: exercises/templates/history/overview.html:29
+msgid "Object"
+msgstr "物件"
+
+#: exercises/templates/history/overview.html:31
+msgid "Changes"
+msgstr "修改"
+
+#: exercises/templates/history/overview.html:32
+msgid "Revert"
+msgstr "還原"
+
+#: exercises/templates/history/overview.html:64
+msgid "View Object"
+msgstr "檢視物件"
+
+#: exercises/templates/history/overview.html:75
+msgid "View changes"
+msgstr "檢視更改"
+
+#: exercises/templates/history/overview.html:86
+msgid "Revert changes"
+msgstr "還原更改"
+
+#: exercises/templates/muscles/admin-overview.html:4
+msgid "Muscle overview"
+msgstr "肌肉總覽"
+
+#: exercises/views/categories.py:72
+msgid "Add category"
+msgstr "新增類別"
+
+#: exercises/views/categories.py:121
+msgid "This will also delete all exercises in this category."
+msgstr "這也會刪除該類別下的所有健身專案."
+
+#: exercises/views/equipment.py:92
+msgid "Add new equipment"
+msgstr "新增器材"
+
+#: exercises/views/equipment.py:104 exercises/views/equipment.py:115
+msgid "Delete equipment?"
+msgstr "刪除器材?"
+
+#: exercises/views/muscles.py:68
+msgid "Add muscle"
+msgstr "新增肌肉"
+
+#: gallery/forms.py:35
+msgid "If date is left empty, it will be read from the image instead"
+msgstr ""
+
+#: gallery/templates/images/overview.html:69
+msgid "Add image"
+msgstr "新增圖片"
+
+#: gym/forms.py:60 gym/templates/gym/member_list.html:44
+msgid "Trainer"
+msgstr "教練員"
+
+#: gym/forms.py:62
+msgid "Gym administrator"
+msgstr "健身房管理員"
+
+#: gym/forms.py:64 gym/templates/gym/member_list.html:52
+msgid "General manager"
+msgstr "總經理"
+
+#: gym/forms.py:98
+msgid "Required. 30 characters or fewer. Letters, digits and @/./+/-/_ only."
+msgstr "不超過30個字元.只允許字母,數字和@/./+/-/_。"
+
+#: gym/forms.py:100
+msgid "This value may contain only letters, numbers and @/.//-/_ characters."
+msgstr "這個值只能包含字母,數字和@/.//-/_。"
+
+#: gym/forms.py:114
+msgid "A user with that username already exists."
+msgstr "該使用者名稱已經被註冊."
+
+#: gym/management/commands/inactive-members.py:95 gym/models/gym_config.py:44
+msgid "Reminder of inactive members"
+msgstr "非活躍會員的提醒"
+
+#: gym/models/admin_user_note.py:67 gym/models/contract.py:305
+#: gym/models/user_document.py:93 gym/templates/contract/view.html:96
+msgid "Note"
+msgstr "備註"
+
+#: gym/models/contract.py:143
+msgid "Yearly"
+msgstr "年度"
+
+#: gym/models/contract.py:144
+msgid "Half yearly"
+msgstr "半年度"
+
+#: gym/models/contract.py:145
+msgid "Monthly"
+msgstr "月度"
+
+#: gym/models/contract.py:146
+msgid "Biweekly"
+msgstr "半月度"
+
+#: gym/models/contract.py:147
+msgid "Weekly"
+msgstr "周計"
+
+#: gym/models/contract.py:148
+msgid "Daily"
+msgstr "日計"
+
+#: gym/models/contract.py:194 gym/templates/contract/view.html:34
+msgid "Contract type"
+msgstr "合同型別"
+
+#: gym/models/contract.py:211 gym/templates/contract/view.html:59
+#: nutrition/forms.py:67
+msgid "Amount"
+msgstr "數量"
+
+#: gym/models/contract.py:221 gym/templates/contract/view.html:63
+msgid "Payment type"
+msgstr "支付型別"
+
+#: gym/models/contract.py:225
+msgid "How often the amount will be charged to the member"
+msgstr "向會員收費的頻率"
+
+#: gym/models/contract.py:231 gym/templates/contract/view.html:24
+msgid "Contract is active"
+msgstr "合同已啟用"
+
+#: gym/models/contract.py:237 gym/templates/contract/view.html:69
+msgid "Start date"
+msgstr "開始時間"
+
+#: gym/models/contract.py:247 gym/templates/contract/view.html:71
+msgid "End date"
+msgstr "結束時間"
+
+#: gym/models/contract.py:263 gym/models/gym.py:73 gym/views/export.py:65
+msgid "ZIP code"
+msgstr "郵政編碼"
+
+#: gym/models/contract.py:271 gym/models/gym.py:81 gym/views/export.py:66
+msgid "City"
+msgstr "城市"
+
+#: gym/models/contract.py:279 gym/models/gym.py:89 gym/views/export.py:67
+msgid "Street"
+msgstr "街道"
+
+#: gym/models/contract.py:295 gym/templates/contract/view.html:92
+msgid "Profession"
+msgstr "職業"
+
+#: gym/models/gym.py:33
+msgid "Trainer: can see the users for a gym"
+msgstr "教練員:可以看到健身房的使用者"
+
+#: gym/models/gym.py:34
+msgid "Admin: can manage users for a gym"
+msgstr "管理員:可以管理健身房的使用者"
+
+#: gym/models/gym.py:35
+msgid "Admin: can administrate the different gyms"
+msgstr "管理員:可以管理不同的健身房"
+
+#: gym/models/gym.py:65 gym/templates/gym/member_list.html:126
+msgid "Owner"
+msgstr "所有者"
+
+#: gym/models/gym_config.py:46
+msgid ""
+"Number of weeks since the last time a user logged his presence to be "
+"considered inactive"
+msgstr "週數,設定一個使用者最後一次上傳他的表現所過的週數來認定為非活躍"
+
+#: gym/models/gym_config.py:56 gym/templates/gym/member_list.html:166
+msgid "Show name in header"
+msgstr "在標題中顯示名稱"
+
+#: gym/models/gym_config.py:57
+msgid "Show the name of the gym in the site header"
+msgstr "在網站標題中顯示健身房的名稱"
+
+#: gym/models/user_config.py:65 gym/templates/gym/member_list.html:200
+msgid "Overview of inactive members"
+msgstr "非活躍會員的總覽"
+
+#: gym/models/user_config.py:66
+msgid "Receive email overviews of inactive members"
+msgstr "查收非活躍會員的郵件預覽"
+
+#: gym/models/user_config.py:93
+msgid "Include this user in the email list with inactive members"
+msgstr "將該使用者新增到非活躍會員的郵件組裡"
+
+#: gym/models/user_document.py:72
+msgid "Document"
+msgstr "文件"
+
+#: gym/models/user_document.py:85
+msgid "Will use file name if nothing provided"
+msgstr "如果什麼都不填寫將使用檔名"
+
+#: gym/templates/admin_notes/list.html:4
+msgid "User notes"
+msgstr "使用者備註"
+
+#: gym/templates/contract/list.html:34
+msgid "Show"
+msgstr "展示"
+
+#: gym/templates/contract/view.html:4
+msgid "Contract"
+msgstr "合同"
+
+#: gym/templates/contract_option/list.html:4
+msgid "Contract options"
+msgstr "合同選項"
+
+#: gym/templates/contract_type/list.html:4
+msgid "Contract types"
+msgstr "合同型別"
+
+#: gym/templates/gym/email_inactive_members.html:2
+#, python-format
+msgid ""
+"The following users have not visited the gym in the last %(weeks)s weeks"
+msgstr "下面的使用者在過去的%(weeks)s 周內沒有訪問健身房"
+
+#: gym/templates/gym/list.html:6
+msgid "Gym list"
+msgstr "健身房列表"
+
+#: gym/templates/gym/list.html:53
+msgid "Global gym configuration"
+msgstr "健身房全域性配置"
+
+#: gym/templates/gym/list.html:69 gym/views/gym.py:171
+msgid "Add new gym"
+msgstr "新增健身房"
+
+#: gym/templates/gym/member_list.html:22
+msgid "Administrators and trainers"
+msgstr "管理員和教練員"
+
+#: gym/templates/gym/member_list.html:48
+msgid "Gym manager"
+msgstr "健身房經理"
+
+#: gym/templates/gym/member_list.html:76
+msgid "This gym has no administrators or trainers"
+msgstr "這個健身房沒有管理員或者教練員"
+
+#: gym/templates/gym/member_list.html:98
+msgid "Export"
+msgstr "匯出"
+
+#: gym/templates/gym/member_list.html:137
+msgid "Members"
+msgstr "會員數"
+
+#: gym/templates/gym/member_list.html:159
+msgid "Gym configuration"
+msgstr "健身房配置"
+
+#: gym/templates/gym/member_list.html:162
+msgid "Inactive members"
+msgstr "非活躍會員"
+
+#: gym/templates/gym/member_list.html:163
+msgid "weeks"
+msgstr "周"
+
+#: gym/templates/gym/member_list.html:197
+msgid "My configuration"
+msgstr "我的配置"
+
+#: gym/templates/gym/member_list.html:234
+msgid "Types"
+msgstr "型別"
+
+#: gym/templates/gym/member_list.html:307
+msgid "Emails"
+msgstr "郵件"
+
+#: gym/templates/gym/member_list.html:336
+msgid "Add member"
+msgstr "新增會員"
+
+#: gym/templates/gym/new_user.html:48 nutrition/templates/rate/form.html:121
+msgid "Info"
+msgstr "提示"
+
+#: gym/templates/gym/new_user.html:50
+msgid ""
+"Please write down the user password or save the exported\n"
+"file, which contains all the user data, and keep it in a safe place. The "
+"password\n"
+"cannot be recovered later."
+msgstr ""
+"請寫下使用者密碼或者儲存包含所有使用者資料的匯出檔案，\n"
+"並把它放到一個安全的位置。\n"
+"此密碼永遠沒有辦法被找回。"
+
+#: gym/templates/gym/new_user.html:57
+msgid "Export user data"
+msgstr "匯出使用者資料"
+
+#: gym/templates/gym/reset_user_password.html:32
+msgid ""
+"This user's password has been reset. Please notify the user of their new "
+"password."
+msgstr "該使用者的密碼已被重置.請提醒使用者使用他們的新密碼."
+
+#: gym/views/admin_notes.py:95 gym/views/document.py:95
+msgid "Add note"
+msgstr "新增備註"
+
+#: gym/views/contract.py:69
+msgid "Add contract"
+msgstr "新增合同"
+
+#: gym/views/contract_option.py:60
+msgid "Add option"
+msgstr "新增選項"
+
+#: gym/views/contract_option.py:159 gym/views/contract_type.py:159
+#, python-brace-format
+msgid "Delete {0}"
+msgstr "刪除{0}"
+
+#: gym/views/contract_type.py:60
+msgid "Add contract type"
+msgstr "新增合同型別"
+
+#: gym/views/export.py:63
+msgid "Gender"
+msgstr "性別"
+
+#: gym/views/gym.py:344
+msgid "Add user to gym"
+msgstr "新增使用者到健身房"
+
+#: gym/views/gym.py:443
+msgid "Edit gym"
+msgstr "編輯健身房"
+
+#: i18n.tpl:2
+msgid "Abs"
+msgstr "腹部"
+
+#: i18n.tpl:3
+msgid "Arms"
+msgstr "手臂"
+
+#: i18n.tpl:4
+msgid "Back"
+msgstr "背部"
+
+#: i18n.tpl:5
+msgid "Barbell"
+msgstr "槓鈴"
+
+#: i18n.tpl:6
+msgid "Bench"
+msgstr "長凳"
+
+#: i18n.tpl:7
+msgid "Biceps"
+msgstr "肱二頭肌"
+
+#: i18n.tpl:8
+msgid "Body Weight"
+msgstr "體重"
+
+#: i18n.tpl:9
+msgid "Calves"
+msgstr "小腿"
+
+#: i18n.tpl:10
+msgid "Cardio"
+msgstr "有氧運動"
+
+#: i18n.tpl:11
+msgid "Chest"
+msgstr "胸部"
+
+#: i18n.tpl:12
+msgid "Dumbbell"
+msgstr "啞鈴"
+
+#: i18n.tpl:13
+msgid "Glutes"
+msgstr "臀大肌"
+
+#: i18n.tpl:14
+msgid "Gym mat"
+msgstr "體操墊"
+
+#: i18n.tpl:15
+msgid "Hamstrings"
+msgstr "腿筋"
+
+#: i18n.tpl:16
+msgid "Incline bench"
+msgstr "斜椅"
+
+#: i18n.tpl:17
+msgid "Kettlebell"
+msgstr "壺鈴"
+
+#: i18n.tpl:18
+msgid "Kilometers"
+msgstr "公里"
+
+#: i18n.tpl:19
+msgid "Kilometers Per Hour"
+msgstr "公里每小時"
+
+#: i18n.tpl:20
+msgid "Lats"
+msgstr "背闊肌"
+
+#: i18n.tpl:21
+msgid "Legs"
+msgstr "雙腿"
+
+#: i18n.tpl:22
+msgid "Lower back"
+msgstr "下背"
+
+#: i18n.tpl:23
+msgid "Max Reps"
+msgstr "最大重複次數"
+
+#: i18n.tpl:24
+msgid "Miles"
+msgstr "英里"
+
+#: i18n.tpl:25
+msgid "Miles Per Hour"
+msgstr "英里每小時"
+
+#: i18n.tpl:26
+msgid "Minutes"
+msgstr "分鐘"
+
+#: i18n.tpl:27
+msgid "Plates"
+msgstr "槓片"
+
+#: i18n.tpl:28
+msgid "Pull-up bar"
+msgstr "上拉桿"
+
+#: i18n.tpl:29
+msgid "Quads"
+msgstr "股四頭肌"
+
+#: i18n.tpl:31
+msgid "Resistance band"
+msgstr "彈力帶"
+
+#: i18n.tpl:32
+msgid "SZ-Bar"
+msgstr "SZ槓"
+
+#: i18n.tpl:33
+msgid "Seconds"
+msgstr "秒"
+
+#: i18n.tpl:34
+msgid "Shoulders"
+msgstr "肩部"
+
+#: i18n.tpl:35
+msgid "Swiss Ball"
+msgstr "平衡球"
+
+#: i18n.tpl:36
+msgid "Triceps"
+msgstr "肱三頭肌"
+
+#: i18n.tpl:37
+msgid "Until Failure"
+msgstr "直到力竭"
+
+#: i18n.tpl:38
+#, fuzzy
+#| msgid "Kilometers"
+msgid "Meters"
+msgstr "公里"
+
+#: i18n.tpl:41
+msgid "none (bodyweight exercise)"
+msgstr "無（體重鍛鍊）"
+
+#: i18n.tpl:42
+msgid "Beginner"
+msgstr "入門"
+
+#: i18n.tpl:43
+msgid "Consistent"
+msgstr "規律"
+
+#: i18n.tpl:44
+msgid "Dedicated"
+msgstr "資深"
+
+#: i18n.tpl:45
+msgid "Obsessed"
+msgstr "狂熱"
+
+#: i18n.tpl:46
+msgid "Legend"
+msgstr "說明"
+
+#: i18n.tpl:47
+msgid "Veteran"
+msgstr "大神"
+
+#: i18n.tpl:48
+msgid "Titan"
+msgstr "泰坦"
+
+#: i18n.tpl:49
+msgid "Unstoppable"
+msgstr "戰神"
+
+#: i18n.tpl:50
+msgid "Weekend Warrior"
+msgstr "週末運動達人"
+
+#: i18n.tpl:51
+msgid "Elephant lifter"
+msgstr "力量怪獸"
+
+#: i18n.tpl:52
+msgid "Bus lifter"
+msgstr "人力起重機"
+
+#: i18n.tpl:53
+msgid "Plane lifter"
+msgstr "撼天者"
+
+#: i18n.tpl:54
+msgid "Blue whale lifter"
+msgstr "深海巨獸"
+
+#: i18n.tpl:55
+msgid "Space Station lifter"
+msgstr "星環使者"
+
+#: i18n.tpl:56
+msgid "Millionaire"
+msgstr "百萬量級"
+
+#: i18n.tpl:57
+msgid "Atlas"
+msgstr "阿特拉斯"
+
+#: i18n.tpl:58
+msgid "Early Bird"
+msgstr "早鳥"
+
+#: i18n.tpl:59
+msgid "Night Owl"
+msgstr "夜貓子"
+
+#: i18n.tpl:60
+msgid "New Year, New Me"
+msgstr "新年,蛻變"
+
+#: i18n.tpl:61
+msgid "Phoenix"
+msgstr "不死鳥"
+
+#: i18n.tpl:62
+#, fuzzy
+#| msgid "Personal data"
+msgid "Personal Record"
+msgstr "個人資料"
+
+#: i18n.tpl:63
+msgid "Complete your first workout"
+msgstr "完成你的首次訓練"
+
+#: i18n.tpl:64
+msgid "Complete 10 workouts"
+msgstr "完成10次訓練"
+
+#: i18n.tpl:65
+msgid "Complete 50 workouts"
+msgstr "完成50次訓練"
+
+#: i18n.tpl:66
+msgid "Complete 100 workouts"
+msgstr "完成100次訓練"
+
+#: i18n.tpl:67
+msgid "Complete 200 workouts"
+msgstr "完成200次訓練"
+
+#: i18n.tpl:68
+msgid "Complete 500 workouts"
+msgstr "完成500次訓練"
+
+#: i18n.tpl:69
+msgid "Complete 1000 workouts"
+msgstr "完成1000次訓練"
+
+#: i18n.tpl:70
+msgid "Maintain a 30-day workout streak"
+msgstr "保持連續 30 天訓練記錄"
+
+#: i18n.tpl:71
+msgid "Work out on Saturday and Sunday for 4 consecutive weekends"
+msgstr "連續 4 周在週六和週日完成訓練"
+
+#: i18n.tpl:72
+#, fuzzy
+msgid "Lift a cumulative total of 5.000 kg"
+msgstr "累計負重達到 5,000 kg"
+
+#: i18n.tpl:73
+msgid "Lift a cumulative total of 20.000 kg"
+msgstr "累計負重達到 20,000 kg"
+
+#: i18n.tpl:74
+msgid "Lift a cumulative total of 50.000 kg"
+msgstr "累計負重達到 50,000 kg"
+
+#: i18n.tpl:75
+msgid "Lift a cumulative total of 150.000 kg"
+msgstr "累計負重達到 150,000 kg"
+
+#: i18n.tpl:76
+msgid "Lift a cumulative total of 450.000 kg"
+msgstr "累計負重達到 450,000 kg"
+
+#: i18n.tpl:77
+msgid "Lift a cumulative total of 1.000.000 kg"
+msgstr "累計負重達到 1,000,000 kg"
+
+#: i18n.tpl:78
+msgid "Lift a cumulative total of 10.000.000 kg"
+msgstr "累計負重達到 10,000,000 kg"
+
+#: i18n.tpl:79
+msgid "Complete a workout before 6:00 AM"
+msgstr "在凌晨 6:00 前完成一次訓練"
+
+#: i18n.tpl:80
+msgid "Complete a workout after 9:00 PM"
+msgstr "在晚上 9:00 後完成一次訓練"
+
+#: i18n.tpl:81
+msgid "Work out on January 1st"
+msgstr "在 1 月 1 日完成一次訓練"
+
+#: i18n.tpl:82
+msgid "Return to training after being inactive for 30 days"
+msgstr "在中斷 30 天后重返訓練"
+
+#: i18n.tpl:83
+msgid "Achieve a new Personal Record on any exercise"
+msgstr "在任何練習中創造新的個人紀錄"
+
+#: mailer/forms.py:34 mailer/templates/mailer/gym/preview.html:32
+msgctxt "As in \"email subject\""
+msgid "Subject"
+msgstr "主題"
+
+#: mailer/forms.py:35 mailer/templates/mailer/gym/preview.html:40
+msgctxt "As in \"content of an email\""
+msgid "Content"
+msgstr "內容"
+
+#: mailer/templates/mailer/gym/form.html:23
+msgid "Generate preview"
+msgstr "生成預覽"
+
+#: mailer/templates/mailer/gym/form.html:28
+#: mailer/templates/mailer/gym/preview.html:62
+msgid "Steps"
+msgstr "步驟"
+
+#: mailer/templates/mailer/gym/form.html:30
+#: mailer/templates/mailer/gym/preview.html:64
+msgid "Fill in the form"
+msgstr "填寫表格"
+
+#: mailer/templates/mailer/gym/form.html:31
+#: mailer/templates/mailer/gym/preview.html:65
+msgid "You will receive a preview email for you to review"
+msgstr "你會收到一封預覽郵件來再次檢查郵件內容"
+
+#: mailer/templates/mailer/gym/form.html:32
+#: mailer/templates/mailer/gym/preview.html:66
+msgid ""
+"You can update and correct the content as often as you need before sending "
+"the emails"
+msgstr "你可以按照你的需要在郵件傳送之前隨時更新或修正郵件的內容"
+
+#: mailer/templates/mailer/gym/preview.html:22
+#: software/templates/about_us.html:167
+msgid "Current version"
+msgstr "當前版本"
+
+#: mailer/templates/mailer/gym/preview.html:47
+msgid "Send emails"
+msgstr "發電子郵件"
+
+#: mailer/templates/mailer/gym/preview.html:51
+#: mailer/templates/mailer/gym/preview.html:56
+msgid "Correction"
+msgstr "修正"
+
+#: manager/dataclasses.py:106
+msgid "Sets"
+msgstr "組"
+
+#: manager/dataclasses.py:124 manager/helpers.py:89
+msgid "Reps"
+msgstr "重複次數"
+
+#: manager/dataclasses.py:158
+msgid "RiR"
+msgstr "力竭之前的剩餘次數"
+
+#: manager/dataclasses.py:165
+msgid "rest"
+msgstr "休息"
+
+#: manager/helpers.py:80
+msgid "Rest day"
+msgstr "休息日"
+
+#: manager/helpers.py:89
+msgid "Exercise"
+msgstr "訓練"
+
+#: manager/management/commands/email-reminders.py:89
+msgid "Routine will expire soon"
+msgstr "訓練計劃即將過期"
+
+#: manager/models/routine.py:154 manager/models/session.py:145
+msgid "The start time cannot be after the end time."
+msgstr "開始時間不能晚於結束時間。"
+
+#: manager/models/session.py:40
+msgid "Bad"
+msgstr "糟糕"
+
+#: manager/models/session.py:41
+msgid "Neutral"
+msgstr "一般"
+
+#: manager/models/session.py:42
+msgid "Good"
+msgstr "很贊"
+
+#: manager/models/session.py:142
+msgid "If you enter a time, you must enter both start and end time."
+msgstr "如果你想設定時間，那麼你必須同時設定開始和結束時間。"
+
+#: manager/templates/routines/email_reminder.tpl:3
+#, python-format
+msgid "Your current workout '%(routine)s' expired %(days)s days ago."
+msgstr "您當前的訓練計劃 “%(routine)s” 已於 %(days)s 天前過期。"
+
+#: manager/templates/routines/email_reminder.tpl:5
+#, python-format
+msgid "Your current workout '%(routine)s' is about to expire in %(days)s days."
+msgstr "您當前的訓練計劃 “%(routine)s” 將在 %(days)s 天后過期。"
+
+#: manager/templates/routines/email_reminder.tpl:9
+msgid ""
+"You will regularly receive such reminders till you add a new workout.\n"
+"Alternatively you can add workouts to a loop schedule, such schedules\n"
+"never produce reminders."
+msgstr ""
+"你會定期收到提醒，直到你新增新的訓練。\n"
+"或者你自行新增一個迴圈訓練，\n"
+"這樣日程表就不會發出提醒。"
+
+#: manager/templates/routines/email_reminder.tpl:12
+#: manager/templates/workout/email_weight_reminder.tpl:9
+msgid ""
+"If you don't want to ever receive email reminders, deactivate the\n"
+"option in your settings."
+msgstr ""
+"如果你不想再收到郵件提醒，\n"
+"在設定中關閉這一項。"
+
+#: manager/templates/routines/email_reminder.tpl:15
+#: manager/templates/workout/email_weight_reminder.tpl:12
+#: nutrition/templates/ingredient/email_new.tpl:9
+#, python-format
+msgid "The %(site)s team"
+msgstr "%(site)s團隊"
+
+#: manager/templates/workout/email_weight_reminder.tpl:3
+#, python-format
+msgid ""
+"Your last weight entry is from %(date)s (%(days)s days ago).\n"
+"Please click the link to access the application and enter a new one."
+msgstr ""
+"你最後一次輸入體重已是%(date)s%(days)s。\n"
+"請點選連結，進入應用，新增新的記錄。"
+
+#: manager/templates/workout/email_weight_reminder.tpl:8
+msgid ""
+"You will regularly receive such reminders till you enter your current weight."
+msgstr "你會定期收到此類提醒，直到你輸入當前體重。"
+
+#: manager/views/pdf.py:75 manager/views/pdf.py:144
+msgid "Workout"
+msgstr "健身"
+
+#: manager/views/pdf.py:77 manager/views/pdf.py:146
+#, python-format
+msgid "Workout for %s"
+msgstr "訓練%s"
+
+#: nutrition/extract_info/off.py:72 nutrition/extract_info/off.py:91
+msgid "Serving"
+msgstr ""
+
+#: nutrition/forms.py:71 nutrition/forms.py:208
+msgid "Unit"
+msgstr "單元"
+
+#: nutrition/forms.py:179 nutrition/templates/rate/form.html:77
+msgid "Basic caloric intake"
+msgstr "基礎熱量攝入"
+
+#: nutrition/forms.py:180
+msgid "Your basic caloric intake as calculated for your data"
+msgstr "根據你的資料算得的基礎熱量攝入"
+
+#: nutrition/forms.py:185
+msgid "Additional calories"
+msgstr "額外卡路里"
+
+#: nutrition/forms.py:187
+msgid ""
+"Additional calories to add to the base rate (to substract, enter a negative "
+"number)"
+msgstr "基礎熱量外額外的卡路里（若有缺口，則輸入負數）"
+
+#: nutrition/forms.py:209
+msgid "grams (g)"
+msgstr ""
+
+#: nutrition/forms.py:219
+msgid "Ingredient"
+msgstr "食譜"
+
+#: nutrition/forms.py:223
+msgid "Also search for names in English"
+msgstr "且以英文名字搜尋"
+
+#: nutrition/forms.py:239
+msgid "Quantity"
+msgstr ""
+
+#: nutrition/forms.py:241
+msgid "Enter a quantity and choose grams (g) or one of the serving units."
+msgstr ""
+
+#: nutrition/models/ingredient.py:526
+#, fuzzy
+#| msgid "Correction"
+msgid "Portion"
+msgstr "修正"
+
+#: nutrition/templates/ingredient/email_new.tpl:1
+#, python-format
+msgid ""
+"Your ingredient '%(ingredient)s' was successfully added to the general\n"
+"database."
+msgstr ""
+"成分%(ingredient)s已經\n"
+"成功新增到總資料庫中。"
+
+#: nutrition/templates/ingredient/email_new.tpl:4
+msgid ""
+"It is now available on the ingredient overview and can be\n"
+"added to nutrition plans. You can access it on this address:"
+msgstr ""
+"它現在可以在成分概覽中可用，且能被加到\n"
+"營養計劃內。你可以透過這個地址來訪問："
+
+#: nutrition/templates/ingredient/email_new.tpl:8
+msgid "Thank you for contributing and making this site better!"
+msgstr "感謝你的貢獻，另這個網站越來越好！"
+
+#: nutrition/templates/ingredient/form.html:4
+msgid "Submitting an ingredient"
+msgstr "提交成分"
+
+#: nutrition/templates/ingredient/form.html:5
+msgid ""
+"Thank you for submitting an ingredient. This is much\n"
+"appreciated!"
+msgstr ""
+"感謝你提交成分\n"
+"社群有你會更好！"
+
+#: nutrition/templates/ingredient/form.html:8
+msgid ""
+"After you submit the form, the administrators will be notified.\n"
+"Once it is reviewed, it will be added to the database. Till this happens,\n"
+"it will not be visible in the overview or the search. In case you added your "
+"email\n"
+"when you registered, you will get notified when the process is completed "
+"sucessfully."
+msgstr ""
+"在你提交這個表格後，管理員會收到提醒\n"
+"表格會在被審閱後加入到資料庫中，在此之前，\n"
+"它在概覽或搜尋中都是不可見的。如果你註冊\n"
+"的時候留了郵箱，流程結束後，你會收到提醒。"
+
+#: nutrition/templates/ingredient/overview.html:32
+#: nutrition/templates/ingredient/overview.html:68
+#: nutrition/templates/ingredient/view.html:143
+msgid "Vegan"
+msgstr ""
+
+#: nutrition/templates/ingredient/overview.html:34
+#: nutrition/templates/ingredient/overview.html:79
+#: nutrition/templates/ingredient/view.html:155
+#, fuzzy
+#| msgid "Variations"
+msgid "Vegetarian"
+msgstr "變體"
+
+#: nutrition/templates/ingredient/overview.html:43
+msgid "No ingredients."
+msgstr "沒有成分。"
+
+#: nutrition/templates/ingredient/overview.html:54
+msgid "Search"
+msgstr "搜尋"
+
+#: nutrition/templates/ingredient/overview.html:57
+msgid "Filter"
+msgstr ""
+
+#: nutrition/templates/ingredient/overview.html:83
+msgid "Apply"
+msgstr ""
+
+#: nutrition/templates/ingredient/overview.html:85
+msgid "Reset"
+msgstr ""
+
+#: nutrition/templates/ingredient/view.html:46 nutrition/views/plan.py:236
+msgid "Macronutrients"
+msgstr "常量營養物"
+
+#: nutrition/templates/ingredient/view.html:55
+msgid "kJ"
+msgstr "千焦"
+
+#: nutrition/templates/ingredient/view.html:71 nutrition/views/plan.py:266
+msgid "Sugar content in carbohydrates"
+msgstr "碳水中的糖含量"
+
+#: nutrition/templates/ingredient/view.html:76
+#: nutrition/templates/ingredient/view.html:92
+#: nutrition/templates/ingredient/view.html:114
+#: nutrition/templates/ingredient/view.html:124
+msgid "n.A."
+msgstr "不可用"
+
+#: nutrition/templates/ingredient/view.html:87 nutrition/views/plan.py:280
+msgid "Saturated fat content in fats"
+msgstr "脂肪中的飽和脂肪含量"
+
+#: nutrition/templates/ingredient/view.html:103
+msgid "Others"
+msgstr "其它"
+
+#: nutrition/templates/ingredient/view.html:109 nutrition/views/plan.py:286
+msgid "Fiber"
+msgstr "纖維素"
+
+#: nutrition/templates/ingredient/view.html:119 nutrition/views/plan.py:292
+msgid "Sodium"
+msgstr "鈉"
+
+#: nutrition/templates/ingredient/view.html:136
+#, fuzzy
+#| msgid "Click here for more information"
+msgid "Dietary information"
+msgstr "點選獲取更多資訊"
+
+#: nutrition/templates/ingredient/view.html:184
+msgid "Add new weight unit"
+msgstr "新增計量單位"
+
+#: nutrition/templates/rate/form.html:26
+msgid "Basal metabolic rate"
+msgstr "基礎代謝率"
+
+#: nutrition/templates/rate/form.html:27
+msgid ""
+"The basal metabolic rate is the amount of energy expended daily\n"
+"at rest. This is the minimum energy needed for the body to function, without "
+"any\n"
+"additional physical activity."
+msgstr ""
+"基礎代謝率是你靜息狀態下每日消耗的能量。\n"
+"這個量用以維持你最基礎的身體需要，不包含\n"
+"任何額外的身體活動。"
+
+#: nutrition/templates/rate/form.html:38
+msgid "Your basic metabolic rate is: "
+msgstr "你的基礎代謝率是： "
+
+#: nutrition/templates/rate/form.html:48
+msgid "Physical activities"
+msgstr "身體活動"
+
+#: nutrition/templates/rate/form.html:49
+msgid ""
+"The physical activity level (PAL) is a factor used to to express\n"
+"the additional physical activity and is used to calculate the total energy\n"
+"required per day."
+msgstr ""
+"身體活動量（PAL）是一個用來體現\n"
+"額外身體活動的因素，並且會被用來\n"
+"計算每日所需的總能量。"
+
+#: nutrition/templates/rate/form.html:60
+msgid "Factor for daily activities: "
+msgstr "每日身體活動指數： "
+
+#: nutrition/templates/rate/form.html:68
+msgid ""
+"The base caloric intake is the amount of calories your metabolism\n"
+"needs based on your level of physical activity."
+msgstr ""
+"基礎熱量攝入是你不同運動\n"
+"水平下代謝所需的熱量。"
+
+#: nutrition/templates/rate/form.html:82
+msgid "Calculate basic caloric intake"
+msgstr "計算基礎熱量攝入"
+
+#: nutrition/templates/rate/form.html:89
+msgid ""
+"The total calories are the actual total calories per day. This\n"
+"might include e.g. a surplus or deficit if you are bulking or cutting. "
+"Alternatively\n"
+"you might just enter yourself the amount of calories if you know the value."
+msgstr ""
+"總卡路里是指每日真實總卡路里數。如果你的每日消耗\n"
+"大於攝入，那麼它就是盈餘的，相反，它就是赤字的。相應地，\n"
+"如果你知道某些卡路里值，你或許需要手動輸入它們。"
+
+#: nutrition/templates/rate/form.html:103
+msgid "Transfer basic intake to total daily calories"
+msgstr "轉移基本攝入量到每日總卡路里"
+
+#: nutrition/templates/rate/form.html:107
+msgid "Add additional calories to total daily calories"
+msgstr "增加額外卡路里到每日總卡路里"
+
+#: nutrition/templates/rate/form.html:111
+msgid "Save total calories to profile"
+msgstr "儲存總熱量到資料"
+
+#: nutrition/templates/rate/form.html:122
+msgid ""
+"Please note that these calculations can only be an\n"
+"approximation. If you base your nutrition plan on these values, observe\n"
+"yourself for some weeks and change the total amount if needed."
+msgstr ""
+"請注意這些計算僅僅是一個估計值。\n"
+"如果你要參考你的熱量計劃，請一定\n"
+"觀察自己幾個星期，按需變更。"
+
+#: nutrition/views/ingredient.py:163
+msgid "Add a new ingredient"
+msgstr "新增一個食譜"
+
+#: nutrition/views/plan.py:127
+msgid "Nutritional plan"
+msgstr "營養計劃"
+
+#: nutrition/views/plan.py:129
+#, python-format
+msgid "Nutritional plan for %s"
+msgstr "%s的計劃"
+
+#: nutrition/views/plan.py:201
+msgid "<i>This is an empty plan, what did you expect on the PDF?</i>"
+msgstr "<i>這是一個空的計劃，你希望在 PDF 上有什麼？</i>"
+
+#: nutrition/views/plan.py:229
+msgid "Nutritional data"
+msgstr "營養資料"
+
+#: nutrition/views/plan.py:237
+msgid "Total"
+msgstr "總量"
+
+#: nutrition/views/plan.py:238
+msgid "Percent of energy"
+msgstr "能量比例"
+
+#: nutrition/views/plan.py:239
+msgid "g per body kg"
+msgstr "克（以每1千克體重記）"
+
+#: nutrition/views/unit_ingredient.py:64
+msgid "Add a new weight unit"
+msgstr "新增計量單位"
+
+#: nutrition/views/unit_ingredient.py:99
+msgid "Edit a weight unit to ingredient connection"
+msgstr "關聯計量單位與食譜"
+
+#: nutrition/views/unit_ingredient.py:129
+msgid "Delete?"
+msgstr "刪除?"
+
+#: software/templates/about_us.html:9
+msgid ""
+"wger helps you track your workouts, manage your nutrition, and reach your "
+"fitness goals. We offer it as free, open-source software you can host "
+"yourself, and also provide a convenient, free, and hosted version for easy "
+"access."
+msgstr ""
+"wger 能幫助您記錄鍛鍊情況、管理營養攝入，從而達成健身目標。我們將其作為免費開"
+"源軟體提供，您可以自行搭建使用；同時，我們也提供便捷、免費的託管版本，方便您"
+"直接使用。"
+
+#: software/templates/about_us.html:18
+msgid "Open Source & free to use ❤️"
+msgstr "開源且免費使用"
+
+#: software/templates/about_us.html:20
+msgid ""
+"wger is built on the principles of open source. Its code is publicly "
+"available, developed by our community, ensuring transparency and giving you "
+"control over your data (especially if self-hosting). The free hosted service "
+"runs entirely on this open-source foundation. We believe powerful fitness "
+"tools should be accessible to everyone."
+msgstr ""
+"wger 基於開源理念構建而成。其程式碼完全公開，由社群共同開發，這不僅確保了透明"
+"度，也讓您能掌控自己的資料（尤其是在自行搭建的情況下）。我們提供的免費託管服"
+"務，也完全基於這一開源基礎執行。我們堅信，強大的健身工具應當為每個人所用。"
+
+#: software/templates/about_us.html:30
+msgid "How you can help"
+msgstr "您可以如何提供幫助"
+
+#: software/templates/about_us.html:40
+msgid "Join the Community"
+msgstr "加入社群"
+
+#: software/templates/about_us.html:46
+msgid "Join the Discord server"
+msgstr "加入 Discord 伺服器"
+
+#: software/templates/about_us.html:47
+msgid ""
+"Hop on the Discord server to chat with the developers and other users, ask "
+"questions, or discuss new features."
+msgstr ""
+"登入 Discord 伺服器，您可以與開發者和其他使用者交流、提問，或探討新功能。"
+
+#: software/templates/about_us.html:55
+msgid "Get news, updates, and announcements about the project on Mastodon."
+msgstr "在 Mastodon 上獲取關於該專案的新聞、更新和公告。"
+
+#: software/templates/about_us.html:61
+msgid ""
+"Spread the word: Tell your friends, gym buddies, or share on social media! "
+"Your enthusiasm helps us grow and reach more people."
+msgstr ""
+"廣而告之：告訴你的朋友、健身夥伴，或者在社交媒體上分享！你的熱情將幫助我們發"
+"展壯大，觸達更多人群。"
+
+#: software/templates/about_us.html:71
+msgid "Contribute your skills"
+msgstr "貢獻您的技能"
+
+#: software/templates/about_us.html:76
+msgid "Report bugs or suggest features"
+msgstr "報告漏洞或提出功能建議"
+
+#: software/templates/about_us.html:78
+msgid "Have a problem or idea? Let us know!"
+msgstr "遇到問題或有想法？請告訴我們！"
+
+#: software/templates/about_us.html:81
+msgid "Improve the exercises"
+msgstr "改善訓練動作"
+
+#: software/templates/about_us.html:82
+msgid "Contribute new exercises, and edit or translate the existing ones."
+msgstr "貢獻新的訓練動作，或對現有動作進行編輯與翻譯。"
+
+#: software/templates/about_us.html:85
+msgid "Translate the application"
+msgstr "翻譯此軟體"
+
+#: software/templates/about_us.html:86
+msgid ""
+"Help make the app accessible in more languages for users around the world."
+msgstr "助力這款應用支援更多語言，以便全球使用者使用。"
+
+#: software/templates/about_us.html:89
+msgid "Contribute code or documentation"
+msgstr "貢獻程式碼或文件"
+
+#: software/templates/about_us.html:90
+msgid "Check out the source code and help us build the next version."
+msgstr "檢視原始碼，助力我們打造下一個版本。"
+
+#: software/templates/about_us.html:96
+msgid "Make a donation"
+msgstr "進行捐贈"
+
+#: software/templates/about_us.html:100
+msgid ""
+"While the project is free and will always remain it, running the server "
+"isn’t! Providing the hosted version of wger involves real, ongoing costs for "
+"server hosting, bandwidth, backups, etc. Development also takes significant "
+"time and effort from volunteers. Your contribution directly supports these "
+"essential costs, helping to keep the service reliable, improving, and free "
+"for everyone."
+msgstr ""
+"儘管該專案始終免費且將保持這一特性，但伺服器的運營並非如此！提供 wger 的託管"
+"版本需要持續投入實際成本，包括伺服器託管、頻寬、備份等費用。此外，開發工作也"
+"耗費了志願者大量的時間和精力。您的捐贈將直接用於支付這些必要開支，助力我們維"
+"持服務的穩定性、推動其持續改進，並確保所有人都能免費使用。"
+
+#: software/templates/about_us.html:135
+msgid "Sponsor on GitHub"
+msgstr "在 GitHub 上提供贊助"
+
+#: software/templates/about_us.html:142
+msgid "Thank You!"
+msgstr "感謝！"
+
+#: software/templates/about_us.html:144
+msgid ""
+"Thank you for being part of the community! We appreciate your usage, "
+"feedback, and any support you can offer."
+msgstr "感謝您成為社群的一員！我們十分感謝您的使用、反饋以及任何形式的支援。"
+
+#: software/templates/about_us.html:155
+msgid "Our goal"
+msgstr "目標"
+
+#: software/templates/about_us.html:158
+msgid ""
+"The goal is to build an awesome and flexible fitness manager, along with a "
+"comprehensive and complete list of exercises and ingredients, all released "
+"under a free license."
+msgstr ""
+"我們的目標是打造一款出色且靈活的健身管理工具，同時構建一份全面完整的訓練動作"
+"與食材清單，所有內容均以免費許可協議釋出。"
+
+#: software/templates/features.html:11
+msgid ""
+"wger Workout Manager is a free, open source web application that manages "
+"your exercises and workouts."
+msgstr "wger 健身管理器是一個免費的開源網路應用。"
+
+#: software/templates/features.html:45
+msgid "Contact"
+msgstr "聯絡"
+
+#: software/templates/features.html:57
+msgid "Mobile app"
+msgstr "手機應用"
+
+#: software/templates/features.html:63 software/templates/features.html:337
+msgid "Donate"
+msgstr "捐贈"
+
+#: software/templates/features.html:68
+msgid "Develop"
+msgstr "開發"
+
+#: software/templates/features.html:73 software/templates/features.html:476
+msgid "Community"
+msgstr "社群"
+
+#: software/templates/features.html:110
+msgid "Track your <br> way to your <br> ideal body"
+msgstr "記錄<br> 完美身材 <br> 之路"
+
+#: software/templates/features.html:113
+msgid ""
+"Join wger, the community-driven <b>free and open-source fitness tracker</b>"
+msgstr "加入wger，一個社群驅動的<b>免費開源健身記錄軟體</b>"
+
+#: software/templates/features.html:123
+msgid "Get Started"
+msgstr "從這裡開始"
+
+#: software/templates/features.html:133
+msgid "people <br> using wger"
+msgstr "使用wger<br> 的人"
+
+#: software/templates/features.html:137
+msgid "exercises <br> for workout creation"
+msgstr "動作<br> 健身安排"
+
+#: software/templates/features.html:141
+#, fuzzy
+#| msgid "foods <br> for meal planing"
+msgid "foods <br> for meal planning"
+msgstr "食物<br> 備營養餐"
+
+#: software/templates/features.html:145
+msgid "stars <br> on GitHub"
+msgstr "讚我<br> 在GitHub上"
+
+#: software/templates/features.html:173
+msgid "Craft your perfect <span>workout routines</span>"
+msgstr "打造你完美 <span>健身計劃</span>"
+
+#: software/templates/features.html:177
+msgid "Design a weekly workout plan from more than 100 exercises"
+msgstr "從超過100個動作裡設計每週健身計劃"
+
+#: software/templates/features.html:180
+msgid "Set reps and sets, duration, or distance goals for each exercise"
+msgstr "為各種動作設定次數、組數、時長或距離目標"
+
+#: software/templates/features.html:183
+msgid "Get guided through your workouts step by step"
+msgstr "一步一步指導你的健身"
+
+#: software/templates/features.html:186
+msgid ""
+"Keep track of the workouts you've done, including how you felt you performed"
+msgstr "記錄你所有的健身，以及當時的表現"
+
+#: software/templates/features.html:211
+msgid "Plan your <span>daily meals</span>"
+msgstr "安排<span>每日健身餐</span>"
+
+#: software/templates/features.html:215
+msgid "Fill your week with nutritious meals that help you perform better"
+msgstr "打造一週營養餐，幫助你更好表現"
+
+#: software/templates/features.html:218
+msgid "Build meals from a database of more than 2 million foods"
+msgstr "從包含超200萬的資料庫中構建你的營養餐"
+
+#: software/templates/features.html:221
+msgid ""
+"Get automatically calculated nutritional values (energy, protein, "
+"carbs, ...) for both individual meals and your entire weekly plan"
+msgstr "為單獨一餐和整週計劃自動計算營養價值（能量、蛋白質、碳水等等）"
+
+#: software/templates/features.html:251
+msgid "Keep track of <span>your progress</span>"
+msgstr "記錄<span>你的進度</span>"
+
+#: software/templates/features.html:256
+msgid "Track and annotate everything about your meals and workouts"
+msgstr "記錄和標註你的每一餐每一次健身的點點滴滴"
+
+#: software/templates/features.html:259
+msgid "Add custom notes"
+msgstr "新增自定義條目"
+
+#: software/templates/features.html:262
+msgid "Record your weight"
+msgstr "記錄你的體重"
+
+#: software/templates/features.html:265
+msgid "Keep a photo log to see your progress"
+msgstr "拍照記錄展現進度"
+
+#: software/templates/features.html:268
+msgid "Use the calendar view to see past entries"
+msgstr "使用日曆模式檢查過去的專案"
+
+#: software/templates/features.html:287
+msgid "Try wger now"
+msgstr "現在來試試 wger 吧"
+
+#: software/templates/features.html:308
+msgid "Powered By <span>the community</span>"
+msgstr "社群<span>驅動</span>"
+
+#: software/templates/features.html:311
+msgid ""
+"wger is funded and created by the open-source community: people like you "
+"translating, adding exercises and nutritional info, developing, and more."
+msgstr ""
+"wger 是開源社群創造和資助的：你我共同翻譯、新增動作和營養資訊、開發，以及一切"
+"一切。"
+
+#: software/templates/features.html:317
+msgid ""
+"We don't use ads, don't sell your personal info, and we share the code under "
+"a free and open-source license."
+msgstr ""
+"我們沒有廣告，也不會出售你的個人資訊，我們以免費和開源的許可證共享程式碼。"
+
+#: software/templates/features.html:322
+msgid "Pitch in and help make wger even better!"
+msgstr "加入我們，讓 wger 一起變得更好！"
+
+#: software/templates/features.html:331
+msgid "Contribute"
+msgstr "貢獻"
+
+#: software/templates/features.html:355
+msgid "Sign Up Now For Free"
+msgstr "免費註冊"
+
+#: software/templates/features.html:369
+msgid "Web version not enough?"
+msgstr "瀏覽器版本還不夠嗎？"
+
+#: software/templates/features.html:371
+msgid "Get the code, too!"
+msgstr "且獲取程式碼！"
+
+#: software/templates/features.html:382
+msgid "Set up a private server for your gym"
+msgstr "為你的健身室搭建一個私人伺服器"
+
+#: software/templates/features.html:385
+msgid ""
+"Don't want your data on an online service? Set up a wger instance on your "
+"own server for free!"
+msgstr "不想要在雲端存放資料？你可以在自己的伺服器搭建一個wger例項！"
+
+#: software/templates/features.html:399
+msgid "Integrate with your own app"
+msgstr "和你自己的軟體整合起來"
+
+#: software/templates/features.html:402
+msgid "wger offers an open API that you can use for your app."
+msgstr "wger提供了開放的API供你的軟體使用。"
+
+#: software/templates/features.html:413
+msgid "Create your own version"
+msgstr "開發專屬版本"
+
+#: software/templates/features.html:416
+msgid ""
+"The source code is available under the GNU AGPLv3 license! Feel free to fork "
+"it on GitHub."
+msgstr "原始碼以 GNU ALPLv3 許可證發行！你可以從 GitHub 上開發分支。"
+
+#: software/templates/features.html:437
+msgid "Account"
+msgstr "賬戶"
+
+#: software/templates/features.html:453
+msgid "Dashboard"
+msgstr "管理面板"
+
+#: software/templates/features.html:485
+msgid "Workout routines"
+msgstr "例行健身"
+
+#: software/templates/features.html:491
+msgid "Discord"
+msgstr "不一致"
+
+#: software/templates/features.html:506
+msgid "Software"
+msgstr "軟體"
+
+#: software/templates/features.html:512
+msgid "Report an issue"
+msgstr "報告問題"
+
+#: software/templates/features.html:518
+msgid "Source Code"
+msgstr "原始碼"
+
+#: software/templates/features.html:524
+msgid "Translation"
+msgstr "翻譯"
+
+#: utils/generic_views.py:246
+msgid "Yes, delete"
+msgstr "是,刪除"
+
+#: utils/models.py:51
+msgid "The original title of this object, if available"
+msgstr "此物件的原始標題（如果有）"
+
+#: utils/models.py:57
+msgid "Link to original object, if available"
+msgstr "連結到原始物件（如果有）"
+
+#: utils/models.py:63
+msgid "Author(s)"
+msgstr "作者"
+
+#: utils/models.py:67
+msgid "If you are not the author, enter the name or source here."
+msgstr "如果你不是作者，請在此處輸入原作者或來源。"
+
+#: utils/models.py:71
+msgid "Link to author profile, if available"
+msgstr "如果有的話，連結到作者簡介"
+
+#: utils/models.py:77
+msgid "Link to the original source, if this is a derivative work"
+msgstr "如果這是衍生作品，請連結到原始來源"
+
+#: utils/models.py:79
+msgid ""
+"Note that a derivative work is one which is not only based on a previous "
+"work, but which also contains sufficient new, creative content to entitle it "
+"to its own copyright."
+msgstr ""
+"請注意，衍生作品不僅基於以前的作品，而且還包含足夠的新創意內容以使其擁有自己"
+"的版權。"
+
+#: weight/forms.py:53
+msgid "Input"
+msgstr "輸入"
+
+#: weight/forms.py:54
+msgid "Date format"
+msgstr "日期格式"
+
+#: weight/management/commands/email-weight-reminder.py:81
+msgid "You have to enter your weight"
+msgstr "您必須輸入您的體重"
+
+#: weight/templates/import_csv_form.html:4
+msgid "Import weight logs"
+msgstr "匯入體重日誌"
+
+#: weight/templates/import_csv_form.html:15
+msgid ""
+"Use this import field to import your weight logs into Workout\n"
+"Manager."
+msgstr ""
+"使用這個匯入欄位來將你的體重記錄\n"
+"匯入到管理器中。"
+
+#: weight/templates/import_csv_form.html:18
+msgid ""
+"You can copy and paste from your spreadsheet into the text input,\n"
+"the system will try to guess the format to import. The only things to "
+"consider is\n"
+"that the first column is the <strong>date</strong>, the second the "
+"<strong>weight</strong>.\n"
+"All further columns are ignored. There is a 1000 row limit.\n"
+msgstr ""
+"您可以從電子表格中複製並貼上到文本輸入中，\n"
+"系統將嘗試猜測要匯入的格式。唯一需要考慮的是\n"
+"第一列是<strong>日期</strong>，第二列是<strong>重量</strong>。\n"
+"所有其他列都將被忽略。行數限制為 1000。\n"
+
+#: weight/templates/import_csv_form.html:24
+msgid ""
+"If there are errors, you can correct or discard them in a\n"
+"second step."
+msgstr ""
+"如果存在錯誤，你可以在\n"
+"第二步，糾正或刪去它們。"
+
+#: weight/templates/import_csv_preview.html:4
+msgid "Preview imported CSV entries"
+msgstr "預覽匯入的CSV條目"
+
+#: weight/templates/import_csv_preview.html:9
+msgid "Successfully converted values"
+msgstr "成功轉換值"
+
+#: weight/templates/import_csv_preview.html:10
+msgid "The following values could be converted."
+msgstr "可以轉換以下值。"
+
+#: weight/templates/import_csv_preview.html:26
+msgid "Errors"
+msgstr "錯誤"
+
+#: weight/templates/import_csv_preview.html:29
+msgid "The following values could not be converted."
+msgstr "無法轉換以下值。"
+
+#: weight/templates/import_csv_preview.html:31
+msgid ""
+"These values could not be converted to a weight log entry.\n"
+"    The reasons for this could be anything from an unrecognised date or "
+"number\n"
+"    format, a problem with the encoding or something else. Please check "
+"that\n"
+"    there are no obvious errors in the list (and correct them if there "
+"are!)\n"
+"    and try to import the list again."
+msgstr ""
+"這些值無法轉換為體重日誌條目。\n"
+"    原因可能是日期或數字格式無法識別、\n"
+"    編碼問題或其他原因。請檢查\n"
+"    列表中沒有明顯錯誤（若有請更正！）\n"
+"    並嘗試再次匯入列表。"
+
+#: weight/templates/import_csv_preview.html:37
+msgid ""
+"Remember that the expected structure is <strong>date</strong>\n"
+"    on the first columns and <strong>weight</strong> on the second."
+msgstr ""
+"請記住我們希望的結構：第一列是 <strong>日期</strong>\n"
+"    第二行是 <strong>重量</strong> 。"
+
+#: weight/templates/import_csv_preview.html:54
+msgid "There were no errors, all entries could be converted!"
+msgstr "沒有錯誤，所有條目都可以轉換！"
+
+#: weight/templates/import_csv_preview.html:58
+msgid "Import all successfully converted entries"
+msgstr "匯入所有成功轉換的條目"
+
+#: weight/templates/import_csv_preview.html:59
+msgid ""
+"Continue here if you want to import into your weight log all\n"
+"entries that were successfully converted. All entries that produced an "
+"error\n"
+"will simply be ignored. It's up to you to decide whether they are useful\n"
+"(unrecognised entries) or not (e.g. headers, comments, etc.)."
+msgstr ""
+"如果您想將所有\n"
+"已成功轉換的條目匯入到您的體重日誌中，請繼續此處。所有產生錯誤的條目\n"
+"將被忽略。由您決定它們是否有用\n"
+"（無法識別的條目）或沒用（例如標題、註釋等）。"
+
+#: weight/templates/import_csv_preview.html:69
+msgid "Import"
+msgstr "匯入"
+
+#: weight/templates/import_csv_preview.html:74
+msgid "Or try it again"
+msgstr "再試一次"
+
+#: weight/templates/import_csv_preview.html:76
+msgid ""
+"You can correct the list here and re-submit it as often as\n"
+"you want."
+msgstr ""
+"您可以在此處更正列表，並根據需要隨時\n"
+"重新提交。"
+
+#: weight/templates/import_csv_preview.html:85
+msgid "Re-Submit"
+msgstr "重新提交"
+
+#~ msgid "Email verification"
+#~ msgstr "郵箱驗證"
+
+#, python-format
+#~ msgid "%(username)s, your email was verified"
+#~ msgstr "%(username)s, 您的電子郵件已驗證"
+
+#~ msgid "Error, invalid verification token"
+#~ msgstr "錯誤，無效的驗證Token"
+
+#~ msgid "Email Confirmation"
+#~ msgstr "郵箱確認"
+
+#, python-format
+#~ msgid "You are almost there, %(username)s!"
+#~ msgstr "你即將完成，%(username)s!"
+
+#, python-format
+#~ msgid "Please click <a href=\"%(link)s\">here</a> to confirm your email"
+#~ msgstr "請點選 <a href=\"%(link)s\">這裡</a> 來驗證你的郵箱"
+
+#, python-format
+#~ msgid "The token expires on %(time)s"
+#~ msgstr "此token將在 %(time)s過期"
+
+#~ msgid "Ingredient weight units"
+#~ msgstr "食譜計量單位"
+
+#~ msgid "Image"
+#~ msgstr "圖片"
+
+#~ msgid "Only PNG and JPEG formats are supported"
+#~ msgstr "只支援PNG和JPEG格式的圖片"
+
+#~ msgid "Some way of answering you (e-mail, etc.)"
+#~ msgstr "回覆你問題的方式(郵件等)"
+
+#~ msgid "Comment"
+#~ msgstr "評論"
+
+#~ msgid "What do you want to say?"
+#~ msgstr "你怎麼看?"
+
+#~ msgid "Feedback"
+#~ msgstr "反饋"
+
+#~ msgid "Your feedback was successfully sent. Thank you!"
+#~ msgstr "你的反饋已經成功傳送.非常感謝!"
+
+#~ msgid "Category"
+#~ msgstr "類別"
+
+#~ msgid "Primary muscles"
+#~ msgstr "主要訓練肌肉"
+
+#~ msgid "Secondary muscles"
+#~ msgstr "次要肌肉"
+
+#~ msgid "Exercise Categories"
+#~ msgstr "訓練類別"
+
+#~ msgid "A comment about how to correctly do this exercise."
+#~ msgstr "關於如何正確做這個健身專案的評論."
+
+#~ msgid "Alias for an exercise"
+#~ msgstr "訓練專案別稱"
+
+#~ msgid "Line"
+#~ msgstr "線條"
+
+#~ msgid "3D"
+#~ msgstr "3D"
+
+#~ msgid "Low-poly"
+#~ msgstr "低多邊形"
+
+#~ msgid "Photo"
+#~ msgstr "照片"
+
+#~ msgid "Other"
+#~ msgstr "其他"
+
+#~ msgid "Height"
+#~ msgstr "身高"
+
+#~ msgid "Width"
+#~ msgstr "寬度"
+
+#~ msgid "Main picture"
+#~ msgstr "首圖"
+
+#~ msgid "Language"
+#~ msgstr "語言"
+
+#~ msgid "Main video"
+#~ msgstr "主影片"
+
+#~ msgid "Video"
+#~ msgstr "影片"
+
+#~ msgid "Size"
+#~ msgstr "大小"
+
+#~ msgid "Duration"
+#~ msgstr "時長"
+
+#~ msgid "Codec"
+#~ msgstr "編碼"
+
+#~ msgid "Codec, long name"
+#~ msgstr "編解碼器的全稱"
+
+#~ msgid "Routine"
+#~ msgstr "訓練計劃"
+
+#~ msgid "Order"
+#~ msgstr "順序"
+
+#~ msgid "Session"
+#~ msgstr "訓練時段"
+
+#~ msgid "Creation date"
+#~ msgstr "建立日期"
+
+#~ msgid "Workout template"
+#~ msgstr "健身計劃模板"
+
+#~ msgid ""
+#~ "Marking a workout as a template will freeze it and allow you to make "
+#~ "copies of it"
+#~ msgstr "將鍛鍊標記為模板將凍結它並允許您複製它"
+
+#~ msgid "Public template"
+#~ msgstr "公共模板"
+
+#~ msgid "A public template is available to other users"
+#~ msgstr "公共模板可供其他使用者使用"
+
+#~ msgid "Any notes you might want to save about this workout session."
+#~ msgstr "您可能想要儲存的有關本次鍛鍊課程的任何筆記。"
+
+#~ msgid ""
+#~ "Your impression about this workout session. Did you exercise as well as "
+#~ "you could?"
+#~ msgstr "您對本次鍛鍊的印象。您鍛鍊得盡善盡美了嗎？"
+
+#~ msgid "Start time"
+#~ msgstr "開始時間"
+
+#~ msgid "Finish time"
+#~ msgstr "結束時間"
+
+#~ msgid "Exercise day"
+#~ msgstr "訓練日"
+
+#~ msgid "Value"
+#~ msgstr "值"
+
+#~ msgid "In kcal per 100g"
+#~ msgstr "以千卡/100克"
+
+#~ msgid "In g per 100g of product"
+#~ msgstr "以克計/100克的產品"
+
+#~ msgid "Link to product"
+#~ msgstr "產品連結"
+
+#~ msgid "Brand name of product"
+#~ msgstr "產品品牌"
+
+#~ msgid "Ingredient Categories"
+#~ msgstr "成分類別"
+
+#~ msgid "Amount in grams"
+#~ msgstr "以克記的重量"
+
+#~ msgid "Unit amount, e.g. \"1 Cup\" or \"1/2 spoon\""
+#~ msgstr "容量（例如一杯或半勺）"
+
+#~ msgid "Nutrition plan"
+#~ msgstr "營養計劃"
+
+#~ msgid "Meal"
+#~ msgstr "一餐"
+
+#~ msgid "Date and Time (Approx.)"
+#~ msgstr "日期和時間（估計）"
+
+#~ msgid "Time (approx)"
+#~ msgstr "時間（估計）"
+
+#~ msgid ""
+#~ "Give meals a textual description / name such as \"Breakfast\" or \"after "
+#~ "workout\""
+#~ msgstr "為這一餐新增名字或文本描述（例如早餐或健身後）"
+
+#~ msgid ""
+#~ "A description of the goal of the plan, e.g. \"Gain mass\" or \"Prepare "
+#~ "for summer\""
+#~ msgstr "描述這個計劃的目標（例如“增重”或者“為夏天做準備”）"
+
+#~ msgid "Use daily calories"
+#~ msgstr "使用日常卡路里"
+
+#~ msgid ""
+#~ "Tick the box if you want to mark this plan as having a goal amount of "
+#~ "calories. You can use the calculator or enter the value yourself."
+#~ msgstr ""
+#~ "如果你想標記一個有目標熱量的計劃，請勾選此項。你可以使用熱量計算器或自己輸"
+#~ "入一個值。"
+
+#~ msgid "Weight entry"
+#~ msgstr "體重輸入"
+
+#, python-format
+#~ msgid ""
+#~ "Back to \"%(target)s\n"
+#~ "                    \""
+#~ msgstr ""
+#~ "返回到\"%(target)s\n"
+#~ "                    \""
+
+#, python-brace-format
+#~ msgid "Configuration for {self.gym.name}"
+#~ msgstr "{self.gym.name}配置"
+
+#~ msgid "Height (in)"
+#~ msgstr "身高（英寸）"
+
+#~ msgid "Weight (kg)"
+#~ msgstr "體重（千克）"
+
+#~ msgid "Weight (lbs)"
+#~ msgstr "體重（磅）"
+
+#~ msgid "Calculate"
+#~ msgstr "計算"
+
+#, python-brace-format
+#~ msgid ""
+#~ "The total energy ({self.energy}kcal) is not the approximate sum of the "
+#~ msgstr "總熱量（{self.energy}千卡）並非加總 "
+
+#~ msgid ""
+#~ "Tick the box if you want to set this image as the main one for the "
+#~ "exercise (will be shown e.g. in the search). The first image is "
+#~ "automatically marked by the system."
+#~ msgstr ""
+#~ "勾選方格,如果你想把這張圖片設定為這個健身專案的主圖(會在搜尋等地方顯示).第"
+#~ "一張圖片會被系統自動標記為主圖."
+
+#~ msgid "The art style of your image"
+#~ msgstr "您的圖片的藝術風格"
+
+#~ msgid "Workouts"
+#~ msgstr "健身"
+
+#~ msgid "About us"
+#~ msgstr "關於我們"
+
+#~ msgid ""
+#~ "Thank you for using wger! wger is a collaborative open source project, "
+#~ "made by fitness enthusiasts from around the world."
+#~ msgstr ""
+#~ "感謝你使用wger！wger是一個協作開源專案，由全世界健身愛好者共同維護。"
+
+#~ msgid ""
+#~ "Get in touch if something didn't behave as expected or if there is a "
+#~ "feature that you feel is missing."
+#~ msgstr "如果有什麼不對勁兒或者你希望新增什麼功能，請聯絡我們。"
+
+#~ msgid "Say hi!"
+#~ msgstr "泥嚎！"
+
+#~ msgid ""
+#~ "If you want to chat with us, hop on the Discord server and get in touch"
+#~ msgstr "如果你想要和我們聊天，加入我們的 Discord 群組吧"
+
+#~ msgid "Mastodon"
+#~ msgstr "長毛象"
+
+#~ msgid "Follow us on mastodon for updates and news about the project"
+#~ msgstr "在長毛象上關注我們，以獲得最新資訊"
+
+#~ msgid ""
+#~ "This application is translated on weblate. If you also want to help, "
+#~ "click the link and start translating"
+#~ msgstr ""
+#~ "這個應用是在Weblate上翻譯的。如果你想要提供幫助，請點選這個連結著手翻譯"
+
+#~ msgid "Source code"
+#~ msgstr "原始碼"
+
+#~ msgid "Get the source code of this application and its server on github"
+#~ msgstr "在Github上獲取這個應用和伺服器的原始碼"
+
+#~ msgid ""
+#~ "Buy us a coffee to help the project, pay for server costs, and keep us "
+#~ "fueled"
+#~ msgstr "打賞我們來支援這個專案！"
+
+#~ msgid "Sample day"
+#~ msgstr "示例健身日"
+
+#~ msgid "Another sample day"
+#~ msgstr "另一個示例健身日"
+
+#~ msgid "Sample nutritional plan"
+#~ msgstr "營養計劃範例"
+
+#, python-brace-format
+#~ msgid "Placeholder workout nr {0} for schedule"
+#~ msgstr "健身計劃中的佔位符{0}"
+
+#~ msgid "My cool workout schedule"
+#~ msgstr "我酷酷的健身日程"
+
+#~ msgid "Empty placeholder schedule"
+#~ msgstr "空的時間表"
+
+#~ msgid "Day of the week"
+#~ msgstr "一週中的天"
+
+#~ msgid "Workouts schedules"
+#~ msgstr "健身日程"
+
+#~ msgid "Add weight entry"
+#~ msgstr "新增體重記錄"
+
+#~ msgid "Placeholder image for translation"
+#~ msgstr "圖片佔位符"
+
+#, python-format
+#~ msgid ""
+#~ "Generate an API key if you want to interact with wger via\n"
+#~ "the <a href=\"%(url)s\" rel=\"nofollow\">REST API</a> it provides (for\n"
+#~ "public resources such as the exercises or ingredients, you don't need to "
+#~ "provide\n"
+#~ "anything). You must pass this information in the header in the format "
+#~ "shown below."
+#~ msgstr ""
+#~ "如果你想要和wger透過<a href=\"%(url)s\" rel=\"nofollow\">REST API</a>交"
+#~ "互，\n"
+#~ "可以生成一個API金鑰（對於公共資源，\n"
+#~ "例如：練習或要素，你不必提供任何資訊）。\n"
+#~ "你必須在請求頭中以下列格式傳入相應資訊。"
+
+#~ msgid "For security reasons, you should only access the API via HTTPS."
+#~ msgstr "基於安全考慮,你只能透過HTTPS協議訪問API."
+
+#~ msgid "Add workout"
+#~ msgstr "新增健身"
+
+#~ msgid "This will delete the exercise from all workouts."
+#~ msgstr "這會從所有的健身中刪除該健身專案."
+
+#~ msgid "The name of the workout"
+#~ msgstr "健身計劃的名稱"
+
+#~ msgid ""
+#~ "A short description or goal of the workout. For example 'Focus on back' "
+#~ "or 'Week 1 of program xy'."
+#~ msgstr ""
+#~ "這個健身的簡介或者目標，例如“專注練背”或者“健身大計某某某的第一週”。"
+
+#~ msgid ""
+#~ "You can search for more than one exercise, they will be grouped together "
+#~ "for a superset."
+#~ msgstr "你可以搜尋多個健身專案,它們將會被聚合成一個超集."
+
+#~ msgid "Type"
+#~ msgstr "型別"
+
+#~ msgid "Table"
+#~ msgstr "表格"
+
+#~ msgid "with images"
+#~ msgstr "帶有圖片"
+
+#~ msgid "with comments"
+#~ msgstr "帶有評論"
+
+#~ msgid ""
+#~ "A description of what is done on this day (e.g. \"Pull day\") or what "
+#~ "body parts are trained (e.g. \"Arms and abs\")"
+#~ msgstr ""
+#~ "對這一天要做什麼（例如“拉力日”）或訓練身體哪些部位（例如“手臂和腹肌”）的描"
+#~ "述"
+
+#~ msgid "Day"
+#~ msgstr "天"
+
+#~ msgid ""
+#~ "Name or short description of the schedule. For example 'Program XYZ'."
+#~ msgstr "日程表的名字或簡介，例如“快速增重增肌”。"
+
+#~ msgid "Schedule active"
+#~ msgstr "日程活躍"
+
+#~ msgid ""
+#~ "Tick the box if you want to mark this schedule as your active one (will "
+#~ "be shown e.g. on your dashboard). All other schedules will then be marked "
+#~ "as inactive"
+#~ msgstr ""
+#~ "如果你想把這個日程表標註為活動的（也就是說讓它顯示在你的主頁面），可以選定"
+#~ "此項。與此同時，其他日程表將被標註為非活動的"
+
+#~ msgid "Is a loop"
+#~ msgstr "是一個迴圈"
+
+#~ msgid ""
+#~ "Tick the box if you want to repeat the schedules in a loop (i.e. A, B, C, "
+#~ "A, B, C, and so on)"
+#~ msgstr "如果要迴圈重複計劃，請勾選此框（即 A、B、C、A、B、C 等）"
+
+#~ msgid "schedule"
+#~ msgstr "日程表"
+
+#~ msgid "The duration in weeks"
+#~ msgstr "每週持續時間"
+
+#~ msgid "Number of sets"
+#~ msgstr "組數"
+
+#~ msgid "You must mark this workout as a template before declaring it public"
+#~ msgstr "您必須先將此鍛鍊標記為模板，然後才能將其宣告為公開"
+
+#~ msgid "Workout log"
+#~ msgstr "健身日誌"
+
+#, python-format
+#~ msgid "Workout log for %(username)s for %(date)s"
+#~ msgstr "%(username)s在%(date)s的健身日誌"
+
+#, python-format
+#~ msgid "Calendar for %(username)s"
+#~ msgstr "%(username)s 的日曆"
+
+#~ msgid "Detail page"
+#~ msgstr "詳細頁面"
+
+#~ msgid "Add log to day"
+#~ msgstr "新增日誌"
+
+#~ msgid ""
+#~ "Click to add weight logs to a training\n"
+#~ "day in your current workout:"
+#~ msgstr ""
+#~ "點選新增體重日誌到\n"
+#~ "現時鍛鍊計劃的一個訓練日："
+
+#~ msgid ""
+#~ "The coloured days in the calendar have weight logs,\n"
+#~ "you can click on them to see the details."
+#~ msgstr ""
+#~ "在日曆中，有顏色標記的日期包含體重日誌，\n"
+#~ "你可以點選它們檢視詳細。"
+
+#~ msgid "Go to current month"
+#~ msgstr "回到當前月份"
+
+#~ msgid "Add new log"
+#~ msgstr "新增日誌"
+
+#~ msgid "Log overview"
+#~ msgstr "日誌概述"
+
+#~ msgid "Workout session"
+#~ msgstr "鍛鍊課程"
+
+#~ msgid "Delete with logs"
+#~ msgstr "刪除日誌"
+
+#~ msgid "Add workout impression"
+#~ msgstr "新增健身印象"
+
+#~ msgid "New weight log"
+#~ msgstr "新的體重記錄"
+
+#~ msgid ""
+#~ "A new workout session (impression, notes, time) will\n"
+#~ "be created if there isn't already one for the selected date. If there is, "
+#~ "it\n"
+#~ "will simply be edited. Weight entries are always added."
+#~ msgstr ""
+#~ "如果所選日期還沒有鍛鍊課程（印象、筆記、時間），\n"
+#~ "則將建立一個新的鍛鍊課程。如果已經存在，\n"
+#~ "則將對其進行編輯。始終會新增體重條目。"
+
+#~ msgid "Your schedules"
+#~ msgstr "你的日程安排"
+
+#~ msgid "active"
+#~ msgstr "活躍"
+
+#~ msgid "No schedules found."
+#~ msgstr "未找到任何時刻表。"
+
+#~ msgid "Add one now"
+#~ msgstr "立刻加一"
+
+#~ msgid ""
+#~ "Schedules are collections of workouts that you do in\n"
+#~ "        succession."
+#~ msgstr ""
+#~ "時間表是您連續進行的鍛鍊的\n"
+#~ "        集合。"
+
+#~ msgid ""
+#~ "You can indicate how long you want to do each workout\n"
+#~ "        before jumping to the next. It is also possible to create a loop, "
+#~ "so you\n"
+#~ "        always do the same workouts in succession, e.g. A > B > C > A > B "
+#~ "> C and so\n"
+#~ "        on."
+#~ msgstr ""
+#~ "您可以指定每次鍛鍊的時間，然後再跳到下一個鍛鍊。\n"
+#~ "        也可以建立一個迴圈，這樣您總是連續進行相同的鍛鍊，\n"
+#~ "        例如 A > B > C > A > B > C\n"
+#~ "        諸如此類。"
+
+#~ msgid ""
+#~ "The currently active schedule will remain active (and be\n"
+#~ "        shown e.g. in your dashboard) till it reaches the last workout or "
+#~ "till you\n"
+#~ "        deactivate it, if it is a loop."
+#~ msgstr ""
+#~ "當前活動的計劃將保持活動狀態\n"
+#~ "        （並顯示在您的儀表板等中），直到它到達最後一次鍛鍊或直到\n"
+#~ "        您將其停用（如果它是一個迴圈）。"
+
+#~ msgid "Add schedule"
+#~ msgstr "新增行程"
+
+#~ msgid "Schedule"
+#~ msgstr "行程表"
+
+#~ msgid ""
+#~ "This schedule is a loop and will go through the workouts above till you "
+#~ "deactivate it"
+#~ msgstr "此計劃是一個迴圈，將執行上述鍛鍊，直到你停用它"
+
+#~ msgid "Weeks"
+#~ msgstr "週數"
+
+#~ msgid "Start schedule"
+#~ msgstr "開始日程"
+
+#, python-format
+#~ msgid ""
+#~ "%(weeks)s Week\n"
+#~ "                                    "
+#~ msgid_plural ""
+#~ "%(weeks)s Weeks\n"
+#~ "                                "
+#~ msgstr[0] ""
+#~ "%(weeks)s 周\n"
+#~ "                                "
+
+#~ msgid "Adding workouts"
+#~ msgstr "新增健身中"
+
+#~ msgid ""
+#~ "Add as many workouts to the schedule as you want. You can\n"
+#~ "            edit the order by dragging and dropping them. It's also "
+#~ "possible to add one workout more\n"
+#~ "            than once."
+#~ msgstr ""
+#~ "在計劃表裡任意新增訓練。你可以\n"
+#~ "            拖拽他們來改變順序；也可以多次新增\n"
+#~ "            某一個訓練。"
+
+#~ msgid "Export calendar file"
+#~ msgstr "匯出日曆檔案"
+
+#~ msgid "Export this schedule as a calendar file."
+#~ msgstr "將此日程表匯出為日曆檔案。"
+
+#~ msgid ""
+#~ "You can then import the file it into your calendar\n"
+#~ "                        application for example google calendar, outlook "
+#~ "or iCal. This will create\n"
+#~ "                        an appointment for each training day with the "
+#~ "appropriate\n"
+#~ "                        exercises."
+#~ msgstr ""
+#~ "你可以把檔案匯入進\n"
+#~ "                        例如谷歌日曆、Outlook 或 iCal 內。\n"
+#~ "                        這會在每一個訓練日生成一個合適的\n"
+#~ "                        訓練安排。"
+
+#~ msgid "Download as PDF"
+#~ msgstr "下載為PDF"
+
+#, python-format
+#~ msgid "Add exercises to day \"%(day_name)s\""
+#~ msgstr "把訓練新增到%(day_name)s日"
+
+#~ msgid ""
+#~ "If you do the same repetitions for all sets,\n"
+#~ "you can just enter one value: e.g. for 4 sets just enter one \"10\" for "
+#~ "the repetitions, this\n"
+#~ "automatically becomes \"4 x 10\"."
+#~ msgstr ""
+#~ "如果你每一組都做相同的次數，\n"
+#~ "你僅需要一個值：例如，對於四組，你只需要輸入一個“10”，\n"
+#~ "它就自動會變成“四乘十”。"
+
+#~ msgid "Edit set"
+#~ msgstr "編輯組"
+
+#~ msgid "Update"
+#~ msgstr "更新"
+
+#~ msgid "No templates found."
+#~ msgstr "沒有健身模板。"
+
+#~ msgid "Mark as workout"
+#~ msgstr "標記此健身計劃"
+
+#~ msgid "Muscles trained"
+#~ msgstr "練出的肌肉"
+
+#~ msgid ""
+#~ "Images show combined muscles as trained by the exercises on the workout."
+#~ msgstr "這個圖片展示了這個健身中健身專案聯合訓練到的所有肌肉。"
+
+#~ msgid "Use this template"
+#~ msgstr "使用此模板"
+
+#~ msgid "Add training days"
+#~ msgstr "新增訓練日"
+
+#~ msgid "Add workout sets to days"
+#~ msgstr "新增健身專案組到健身日"
+
+#~ msgid "Set the repetitions for each set"
+#~ msgstr "為每一組設定次數"
+
+#~ msgid "Export this workout as a calendar file."
+#~ msgstr "將該訓練匯出為日曆檔案。"
+
+#~ msgid "Logs"
+#~ msgstr "記錄"
+
+#~ msgid "View logs"
+#~ msgstr "檢視記錄"
+
+#~ msgid "Mark as template"
+#~ msgstr "標記為模板"
+
+#~ msgid "Add workout day"
+#~ msgstr "新增健身日"
+
+#~ msgid "Delete workout log"
+#~ msgstr "刪除健身日誌"
+
+#~ msgid "Create schedule"
+#~ msgstr "建立規劃"
+
+#~ msgid "Edit workout"
+#~ msgstr "編輯健身"
+
+#~ msgid "Copy"
+#~ msgstr "複製"
+
+#, python-brace-format
+#~ msgid "Edit workout impression for {0}"
+#~ msgstr "為 {0}編輯健身印象"
+
+#, python-brace-format
+#~ msgid "New workout impression for the {0}"
+#~ msgstr "{0}的新的健身印象"
+
+#~ msgid "This will delete all weight logs for this day as well."
+#~ msgstr "這還會刪除此日的全部重量記錄。"
+
+#, python-format
+#~ msgid "Edit weight entry for the %s"
+#~ msgstr "編輯 %s 的體重條目"
+
+#~ msgid "Successfully deleted."
+#~ msgstr "已成功刪除。"
+
+#, python-format
+#~ msgid "Delete weight entry for the %s"
+#~ msgstr "刪除 %s 的體重條目"
+
+#~ msgid "Move me"
+#~ msgstr "移開我"
+
+#~ msgid "Results"
+#~ msgstr "結果"
+
+#~ msgid "Your BMI is: "
+#~ msgstr "你的 BMI 是："
+
+#~ msgid "Adipositas III"
+#~ msgstr "三級肥胖"
+
+#~ msgid "Adipositas II"
+#~ msgstr "二級肥胖"
+
+#~ msgid "Adipositas I"
+#~ msgstr "一級肥胖"
+
+#~ msgid "Overweight"
+#~ msgstr "超重"
+
+#~ msgid "Normal weight"
+#~ msgstr "正常體重"
+
+#~ msgid "Slight underweight"
+#~ msgstr "稍微偏瘦"
+
+#~ msgid "Moderate underweight"
+#~ msgstr "中等偏瘦"
+
+#~ msgid "Strong underweight"
+#~ msgstr "嚴重偏瘦"
+
+#~ msgid ""
+#~ "Use the form to calculate your BMI (Body Mass Index).\n"
+#~ "If you have entered data in the weight section, the last entry will\n"
+#~ "be used automatically. Otherwise the weight you enter here will be saved\n"
+#~ "in a new entry."
+#~ msgstr ""
+#~ "使用左邊的表格來計算你的 BMI。\n"
+#~ "如果你已經在體重區域輸入過你的體重，那麼體重一欄會自動填充你的資料。\n"
+#~ "否則，你輸入的體重資料將會被儲存為新的體重記錄。"
+
+#~ msgid ""
+#~ "If a license has been localized, e.g. the Creative Commons\n"
+#~ "            licenses for the different countries, add them as separate "
+#~ "entries here."
+#~ msgstr ""
+#~ "如果一個許可證已經本地化，例如，不同國家的 \"知識共享 \"\n"
+#~ "許可證，請將它們作為單獨的條目新增到這裡。"
+
+#~ msgid "Add weight log"
+#~ msgstr "新增體重記錄"
+
+#~ msgid "This exercise has no repetitions."
+#~ msgstr "這個健身專案沒有重複次數."
+
+#~ msgid "Edit them now."
+#~ msgstr "現在編輯它們."
+
+#~ msgid "Add exercises to this workout day"
+#~ msgstr "新增健身專案到這個健身日"
+
+#~ msgid "Weight log for workout"
+#~ msgstr "健身的體重日誌"
+
+#~ msgid "Add weight log to this day"
+#~ msgstr "新增體重日誌到該訓練日"
+
+#~ msgid "Add ingredient"
+#~ msgstr "新增食譜"
+
+#~ msgid "Edit ingredient"
+#~ msgstr "編輯食譜"
+
+#~ msgid "Delete ingredient"
+#~ msgstr "刪除食譜"
+
+#~ msgid "Ingredients pending review"
+#~ msgstr "食譜稽核"
+
+#~ msgid "Fibres"
+#~ msgstr "纖維"
+
+#, fuzzy, python-brace-format
+#~| msgid "The user {0} submitted a new exercise \"{1}\"."
+#~ msgid ""
+#~ "The user {request.user.username} submitted a new ingredient \"{self.name}"
+#~ "\"."
+#~ msgstr "使用者{0}提交了一次新訓練“{1}”."
+
+#~ msgid "Submission date"
+#~ msgstr "提交日期"
+
+#~ msgid "Ingredient is pending review"
+#~ msgstr "該食譜待稽核"
+
+#~ msgid ""
+#~ "This user submitted ingredient is pending a decision to be\n"
+#~ "included in the database. Till then, it will not be shown in the overview "
+#~ "or\n"
+#~ "the search."
+#~ msgstr ""
+#~ "使用者提交一個新的食譜之後,會在這裡進行稽核,\n"
+#~ "最終來決定是否將申請的食譜新增到資料庫中.稽核之前,該食譜不會在食譜總覽或"
+#~ "者\n"
+#~ "食譜搜尋中出現."
+
+#~ msgid "Please select one of the options below."
+#~ msgstr "請選擇透過或者拒絕."
+
+#~ msgid "Accept"
+#~ msgstr "接受"
+
+#~ msgid "Decline"
+#~ msgstr "拒絕"
+
+#~ msgid "About"
+#~ msgstr "關於"
+
+#~ msgid "Pending"
+#~ msgstr "稽核中"
+
+#~ msgid "Accepted"
+#~ msgstr "已接受"
+
+#~ msgid "Declined"
+#~ msgstr "已拒絕"
+
+#~ msgid "Share"
+#~ msgstr "分享"
+
+#~ msgid ""
+#~ "Click to add weight logs to a training\n"
+#~ "                            day in your current workout:"
+#~ msgstr ""
+#~ "點選新增體重日誌\n"
+#~ "                            到您目前鍛鍊計劃的一個訓練日："
+
+#~ msgid "This workout is part of a schedule:"
+#~ msgstr "這個健身是日程的一部分："
+
+#~ msgid ""
+#~ "The current workout is selected from your active schedule or, if you "
+#~ "don't have one, simply by date."
+#~ msgstr ""
+#~ "當前的鍛鍊是從您的健身計劃中選擇的，如果您沒有活動計劃，則只需按日期選擇。"
+
+#~ msgid "Share this page"
+#~ msgstr "分享這個頁面"
+
+#, fuzzy
+#~| msgid ""
+#~| "Before you share links on social media you need to allow external access."
+#~ msgid ""
+#~ "Before you share links on social media you need to allow external\n"
+#~ "                            access."
+#~ msgstr "在你分享連結到社交媒體之前,你需要允許外部訪問."
+
+#~ msgid "That's done here"
+#~ msgstr "已經完成"
+
+#~ msgid "ingredient name"
+#~ msgstr "食譜名稱"
+
+#~ msgid "Only registered users can do this"
+#~ msgstr "只有註冊使用者才可以操作"
+
+#~ msgid "Export as CSV"
+#~ msgstr "匯出為CSV檔案"
+
+#~ msgid "Import from spreadsheet"
+#~ msgstr "從電子表格匯入"
+
+#~ msgid "Something happened that is not allowed."
+#~ msgstr "不允許的事情發生了。"
+
+#~ msgid "Something happened that caused an error."
+#~ msgstr "某個問題導致了錯誤."
+
+#~ msgid "Add new diary entry"
+#~ msgstr "新增新的日記條目"
+
+#~ msgid ""
+#~ "Click to add an entry to your nutrition diary for today. You can either "
+#~ "log a meal as you defined it, or entry any number of custom entries."
+#~ msgstr ""
+#~ "點選新增一個條目到你今天的營養日記。您可以按照自己的定義記錄一餐，也可以輸"
+#~ "入任意數量的自定義條目。"
+
+#~ msgid "Add custom diary entry"
+#~ msgstr "新增自定義日記條目"
+
+#~ msgid "No nutrition plans."
+#~ msgstr "沒有健身計劃."
+
+#~ msgid "request info"
+#~ msgstr "請求資訊"
+
+#~ msgid "response info"
+#~ msgstr "響應資訊"
+
+#~ msgid "Add nutrition plan"
+#~ msgstr "新增營養計劃"
+
+#~ msgid "g"
+#~ msgstr "克"
+
+#~ msgid "Your nutrition plans"
+#~ msgstr "你的營養計劃"
+
+#~ msgid "Goal"
+#~ msgstr "目標"
+
+#~ msgid "Edit nutrition plan"
+#~ msgstr "編輯營養計劃"
+
+#~ msgid "Make a copy of this nutrition plan"
+#~ msgstr "複製該營養計劃"
+
+#~ msgid "Delete nutrition plan"
+#~ msgstr "刪除營養計劃"
+
+#~ msgid "Free license"
+#~ msgstr "免費許可協議"
+
+#~ msgid "This content is available under the following license:"
+#~ msgstr "此內容是根據以下許可協議可用:"
+
+#~ msgid "Your workouts"
+#~ msgstr "你的健身"
+
+#~ msgid "Your body."
+#~ msgstr "你的身體."
+
+#~ msgid "Your workouts."
+#~ msgstr "你的健身."
+
+#~ msgid "Your data."
+#~ msgstr "你的資料."
+
+#~ msgid "Your progress."
+#~ msgstr "你的進步."
+
+#~ msgid "Weight tracker"
+#~ msgstr "體重追蹤"
+
+#~ msgid "Exercise database"
+#~ msgstr "健身專案資料庫"
+
+#~ msgid "Gym management"
+#~ msgstr "健身房管理"
+
+#~ msgid "Add exercise comment"
+#~ msgstr "新增健身專案的評論"
+
+#~ msgid "Ingredients"
+#~ msgstr "食譜"
+
+#~ msgid ""
+#~ "Use the configuration to select in what languages the\n"
+#~ "exercises and ingredients will be shown for the current language (for "
+#~ "example\n"
+#~ "the exercises should be shown in languages A, B and C; the ingredients "
+#~ "only\n"
+#~ "in A)."
+#~ msgstr ""
+#~ "使用這個配置來選擇在當前語言環境下,\n"
+#~ "健身專案和食譜應該用什麼語言來展示\n"
+#~ "(例如,健身專案應該使用語言A,B,C來展示；而食譜\n"
+#~ "只是用語言A來展示)."
+
+#~ msgctxt "as in sorted by category"
+#~ msgid "by category"
+#~ msgstr "按類別"
+
+#~ msgctxt "as in sorted by muscle"
+#~ msgid "by muscle"
+#~ msgstr "按肌肉"
+
+#~ msgctxt "as in sorted by equipment"
+#~ msgid "by equipment"
+#~ msgstr "按器械"
+
+#~ msgid "Add new exercise"
+#~ msgstr "新增健身專案"
+
+#~ msgid "Exercises pending review"
+#~ msgstr "健身專案稽核"
+
+#~ msgid "Exercise was successfully added to the general database"
+#~ msgstr "健身專案被成功新增到通用資料庫中"
+
+#~ msgid "New user submitted exercise"
+#~ msgstr "新使用者提交鍛鍊動作"
+
+#~ msgid "New user submitted image"
+#~ msgstr "新使用者提交的圖片"
+
+#, python-brace-format
+#~ msgid "The user {0} submitted a new image \"{1}\" for exercise {2}."
+#~ msgstr "使用者{0}為健身專案{2}提交了一個新圖片\"{1}\"."
+
+#~ msgid "Equipment overview"
+#~ msgstr "器材總覽"
+
+#~ msgid "Main muscles"
+#~ msgstr "主要肌肉"
+
+#~ msgid ""
+#~ "No exercises for this equipment. Add or edit an exercise and set the "
+#~ "equipment."
+#~ msgstr "沒有健身專案使用這個器材.新增或者編輯健身專案,然後設定使用該器材."
+
+#~ msgid "exercise name"
+#~ msgstr "健身專案名稱"
+
+#, python-format
+#~ msgid ""
+#~ "Your exercise '%(exercise)s' was successfully added to the general\n"
+#~ "database."
+#~ msgstr "你的健身專案 '%(exercise)s'被成功新增到資料庫中."
+
+#~ msgid "Submitting an exercise"
+#~ msgstr "提交健身專案中"
+
+#~ msgid ""
+#~ "Thank you for submitting an exercise. This is much\n"
+#~ "appreciated!"
+#~ msgstr ""
+#~ "感謝你提交一個新的健身專案.\n"
+#~ "非常感激你的貢獻."
+
+#~ msgid ""
+#~ "After you submit the form, the administrators will be notified.\n"
+#~ "Once it is reviewed, it will be added to the database. Till this "
+#~ "happens,\n"
+#~ "it will not be visible in the overview or the search. In case you added "
+#~ "your email\n"
+#~ "when you registered, you will get notified when the process is completed "
+#~ "successfully."
+#~ msgstr ""
+#~ "你提交申請表單之後,管理員會收到通知.如果被稽核透過,那麼就會被新增到資料庫"
+#~ "中.\n"
+#~ "管理員稽核之前,在總覽或者搜尋中不會看到.\n"
+#~ "如果你在註冊的時候添加了郵件,那麼在稽核過程成功完成之後,你也會收到通知."
+
+#~ msgid "Correcting an exercise"
+#~ msgstr "修正健身專案中"
+
+#~ msgid ""
+#~ "Thank you for correcting and improving this exercise.\n"
+#~ "This is much appreciated!"
+#~ msgstr "感謝你修正並改善這個健身專案.感激你的貢獻."
+
+#~ msgid ""
+#~ "After you submit the form, the administrators will be notified.\n"
+#~ "Once the changes are reviewed the exercise will be updated."
+#~ msgstr ""
+#~ "你提交申請表單之後,管理員會收到通知.\n"
+#~ "一旦修改被稽核透過,那麼該健身專案也會隨之更新."
+
+#~ msgid "No categories."
+#~ msgstr "沒有類別."
+
+#~ msgid "Use link to create one"
+#~ msgstr "使用連結來新建一個"
+
+#~ msgid "Exercise is pending review"
+#~ msgstr "該健身專案待稽核"
+
+#~ msgid "Till then, it will not be shown in the overview or the search."
+#~ msgstr "在這之前,它不會出現在總覽和搜尋中出現"
+
+#~ msgid "Images"
+#~ msgstr "圖片"
+
+#~ msgid "Add new image"
+#~ msgstr "新增圖片"
+
+#~ msgid "Videos"
+#~ msgstr "影片"
+
+#~ msgid "Add new video"
+#~ msgstr "新增影片"
+
+#~ msgid "Images pending review"
+#~ msgstr "待稽核的圖片"
+
+#~ msgid "Comments for this exercise"
+#~ msgstr "健身專案的評論"
+
+#~ msgid "Add new comment"
+#~ msgstr "新增評論"
+
+#~ msgid "The diagram shows the most used muscles on this exercise"
+#~ msgstr "下面的簡圖展示在這次練習中使用最多的肌肉群"
+
+#~ msgid "Exercise Variations"
+#~ msgstr "動作變體"
+
+#~ msgid "Submit a correction"
+#~ msgstr "提交修正"
+
+#~ msgid "Add exercise"
+#~ msgstr "新增健身專案"
+
+#~ msgid ""
+#~ "Thank you. Once the changes are reviewed the exercise will be updated."
+#~ msgstr "謝謝你. 一旦修改被稽核透過,那麼該健身專案也會隨之更新."
+
+#, python-brace-format
+#~ msgid "Correct {0}"
+#~ msgstr "修正{0}"
+
+#~ msgid "Exercise was successfully marked as rejected"
+#~ msgstr "健身專案被成功標記為拒絕."
+
+#~ msgid "Edit exercise image"
+#~ msgstr "編輯健身專案圖片"
+
+#~ msgid "Delete exercise image?"
+#~ msgstr "刪除健身專案圖片?"
+
+#~ msgid "Anterior deltoid"
+#~ msgstr "前三角肌"
+
+#~ msgid "Biceps femoris"
+#~ msgstr "股二頭肌"
+
+#~ msgid "Brachialis"
+#~ msgstr "肱肌"
+
+#~ msgid "Gastrocnemius"
+#~ msgstr "腓腸肌"
+
+#~ msgid "Gluteus maximus"
+#~ msgstr "股大肌"
+
+#~ msgid "Latissimus dorsi"
+#~ msgstr "背闊肌"
+
+#~ msgid "Obliquus externus abdominis"
+#~ msgstr "腹外斜肌"
+
+#~ msgid "Pectoralis major"
+#~ msgstr "大胸肌"
+
+#~ msgid "Quadriceps femoris"
+#~ msgstr "股四頭肌"
+
+#~ msgid "Rectus abdominis"
+#~ msgstr "腹直肌"
+
+#~ msgid "Serratus anterior"
+#~ msgstr "前鋸肌"
+
+#~ msgid "Soleus"
+#~ msgstr "比目魚肌"
+
+#~ msgid "Trapezius"
+#~ msgstr "斜方肌"
+
+#~ msgid "Your current weight is: "
+#~ msgstr "你現在的體重是: "
+
+#~ msgid "Released under the Affero GPL"
+#~ msgstr "以Affero GPL許可協議發行"
+
+#~ msgid "Responsible for the content of this site as per German law §5 TMG:"
+#~ msgstr "根據德國法律§5 TMG，對本網站的內容負責。"
+
+#~ msgid "GNUPG-Key:"
+#~ msgstr "GnuPG-公鑰："
+
+#~ msgid "Get in touch"
+#~ msgstr "聯絡我們"
+
+#~ msgid ""
+#~ "If you want to further help and improve this project,\n"
+#~ "you might also be interested <a href=\"%(contribute)s\">in contributing</"
+#~ "a>."
+#~ msgstr ""
+#~ "如果你想要更近一步地幫助提升這個專案,你或許也會對 <a href=\"%"
+#~ "(contribute)s\">感興趣</a>."
+
+#~ msgid "Feedback form"
+#~ msgstr "反饋表格"
+
+#~ msgid ""
+#~ "A simple contact form. Remember that\n"
+#~ "if you want an answer, you need to include some way to contact you."
+#~ msgstr ""
+#~ "一個簡單的聯絡表格.記住,\n"
+#~ "如果你想要一個答案,你需要留下你的聯絡方式."
+
+#~ msgid "Twitter"
+#~ msgstr "推特"
+
+#~ msgid ""
+#~ "We are also on twitter. Write us and tell us what\n"
+#~ "you think! Except patches, don't send patches via twitter."
+#~ msgstr ""
+#~ "我們也在推特上.推特我們告訴我們你的想法!當然,除了補丁包,請不要透過推特傳送"
+#~ "補丁包."
+
+#~ msgid ""
+#~ "Use the public group to get support for your\n"
+#~ "local wger installation, discuss issues or your new idea, etc.\n"
+#~ "(no registration needed)"
+#~ msgstr ""
+#~ "在公開小組, 你可以獲取wger本地安裝的支援,\n"
+#~ "你也可以討論問題,表達你的想法等.\n"
+#~ "(無需註冊)"
+
+#~ msgid "Open feedback form"
+#~ msgstr "開啟反饋表單"
+
+#~ msgid "tweet to @wger_project"
+#~ msgstr "發推給@wger_project"
+
+#~ msgid "Problems and wishes"
+#~ msgstr "問題和期望"
+
+#~ msgid ""
+#~ "wger Workout Manager is build by volunteers,\n"
+#~ "the development process is open and freely accessible to anybody "
+#~ "interested.\n"
+#~ "If you are new to the free software world, we recommend to take a\n"
+#~ "look <a href=\"http://schlitt.info/opensource/blog/"
+#~ "0541_10_golden_rules_for_starting_with_open_source.html\">this\n"
+#~ "article</a> which summarizes they way open source projects work very "
+#~ "well. "
+#~ msgstr ""
+#~ "wger 健身經理是志願者們參與開發的.整個開發的過程\n"
+#~ "是公開的,並且任何對這個專案感興趣的人都可以免費參與進來.如果您對自由軟體世"
+#~ "界不熟悉,那麼我們推薦您瀏覽\n"
+#~ "一下<a href=\"http://schlitt.info/opensource/blog/"
+#~ "0541_10_golden_rules_for_starting_with_open_source.html\">這篇文章</a>, \n"
+#~ "它會告訴您開源專案是如何良好運作的."
+
+#, fuzzy
+#~| msgid ""
+#~| "Do you want to use wger in your own language?\n"
+#~| "Do you think the current translation could be improved?\n"
+#~| "The translations are easily managed and edited online, if you are "
+#~| "interested,\n"
+#~| "go to the transifex site, request access and we will set everything\n"
+#~| "up. "
+#~ msgid ""
+#~ "Do you want to use wger in your own language?\n"
+#~ "Do you think the current translation could be improved?\n"
+#~ "The translations are easily managed and edited online, if you are "
+#~ "interested,\n"
+#~ "visit the link and start translating."
+#~ msgstr ""
+#~ "你想透過母語來使用wger嗎?\n"
+#~ "你認為現在wger的翻譯有待提高嗎?\n"
+#~ "翻譯過程是很容易線上管理和編輯的,如果你感興趣,請訪問transifex網站,\n"
+#~ "發出翻譯請求,然後我們會搞定一切."
+
+#~ msgid "Reporting a problem"
+#~ msgstr "報告問題"
+
+#~ msgid ""
+#~ "\n"
+#~ "No software is perfect. For some severe errors, an email will be "
+#~ "automatically sent, but\n"
+#~ "not always, so I depend on you reporting everything that didn't behave as "
+#~ "expected.\n"
+#~ "Please describe in as much detail as you can what you were doing when the "
+#~ "error\n"
+#~ "happened.\n"
+#~ msgstr ""
+#~ "\n"
+#~ "沒有軟體是完美的.電子郵件會報告一些嚴重的錯誤,但是郵件並不總是可靠的,所以,"
+#~ "如果該軟體\n"
+#~ "出現任何非預期的錯誤,請報告給我,我將感激不盡.當然,在錯誤發生的時候,你在執"
+#~ "行什麼\n"
+#~ "操作,基於什麼樣的步驟等,這些資訊越是詳細,對於我排查問題越是有\n"
+#~ "幫助.\n"
+
+#~ msgid "report problem to the issue tracker"
+#~ msgstr "使用問題追蹤器報告問題"
+
+#~ msgid "Enhancements"
+#~ msgstr "軟體改善"
+
+#~ msgid ""
+#~ "\n"
+#~ "The issue tracker can also be used to document enhancements to the "
+#~ "software.\n"
+#~ "If you have some suggestions or think a feature is missing, feel\n"
+#~ "free to open a ticket. This can be anything from a slight change to a "
+#~ "whole\n"
+#~ "new section of the site. Please keep in mind that not all wishes can be\n"
+#~ "implemented."
+#~ msgstr ""
+#~ "\n"
+#~ "github上的問題追蹤可以被用來記錄這個軟體改善的過程.\n"
+#~ "如果你有任何建議或者認為軟體的某個功能缺失,請放心開啟一個追蹤器.\n"
+#~ "這可以是一個微小的變更,也可以是這個站點某個板塊的去留等.\n"
+#~ "但是,也請諒解,並不是所有的期望都會被實現."
+
+#~ msgid "report wish to the issue tracker"
+#~ msgstr "使用問題追蹤器提出期望"
+
+#~ msgid "No Github account?"
+#~ msgstr "沒有github賬戶?"
+
+#~ msgid ""
+#~ "Filing an issue requires a github account, if you don't\n"
+#~ "have one and don't want to register, you can also send it to\n"
+#~ "<a href=\"https://groups.google.com/group/wger\">the mailing list</a>."
+#~ msgstr ""
+#~ "提出一個問題需要一個github帳戶,如果你沒有\n"
+#~ "github賬戶並且不想註冊,你也可以選擇把問題傳送到\n"
+#~ "<a href=\"https://groups.google.com/group/wger\">郵件列表</a>"
+
+#~ msgid ""
+#~ "wger Workout Manager is Free/Libre Open Source\n"
+#~ "Software (FLOSS)."
+#~ msgstr ""
+#~ "wger 健身經理是免費/自由 開源\n"
+#~ "軟體(FLOSS)."
+
+#~ msgid ""
+#~ "wger Workout Manager is released under the <strong>Affero GNU\n"
+#~ "General Public License (AGPL)  Version 3+</strong> and can (under the "
+#~ "conditions\n"
+#~ "of the license) be used, modified and distributed (also with "
+#~ "modifications)\n"
+#~ "without restrictions."
+#~ msgstr ""
+#~ "wger 健身經理是以 <strong>Affero GNU General Public License\n"
+#~ " (AGPL) Version 3+</strong>發行的,並且(在該軟體條款下)\n"
+#~ "可以無限制地使用,修改和發行(當然包括修改再發行)"
+
+#~ msgid "Use pauses in workout timer"
+#~ msgstr "在鍛鍊計時器中使用暫停功能"
+
+#~ msgid "Check to activate timer pauses between exercises."
+#~ msgstr "勾選以啟用健身間隔的計時器"
+
+#~ msgid "Default duration of workout pauses"
+#~ msgstr "預設的健身間隔持續時間"
+
+#~ msgid ""
+#~ "Default duration in seconds of pauses used by the timer in the gym mode."
+#~ msgstr "健身模式的計時器使用預設的健身間隔的持續時間,以秒為單位."
+
+#~ msgid "The goal or description of the new workout."
+#~ msgstr "新健身的目標或者描述"
+
+#~ msgid "Your workout today"
+#~ msgstr "你今天的健身"

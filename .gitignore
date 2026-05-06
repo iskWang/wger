@@ -91,3 +91,4 @@ venv-wger
 
 # macOS
 .DS_Store
+wger/locale/*/LC_MESSAGES/*.mo

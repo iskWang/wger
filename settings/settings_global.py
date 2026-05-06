@@ -287,7 +287,7 @@ AVAILABLE_LANGUAGES = (
     ('tr', 'Turkish'),
     ('uk', 'Ukrainian'),
     ('zh-hans', 'Chinese simplified'),
-    ('zh-hant', 'Traditional Chinese'),
+    ('zh-hant', '繁體中文'),
 )
 
 # Default language code for this installation.
