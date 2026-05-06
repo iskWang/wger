@@ -1,0 +1,48 @@
+services:
+  web:
+    platform: linux/arm64
+    environment:
+      LANGUAGE_CODE: en
+    volumes:
+      - ./settings:/home/wger/src/settings
+      - ./wger/locale:/home/wger/src/wger/locale
+      - ./extras/docker/production/entrypoint.local.sh:/home/wger/entrypoint.local.sh:ro
+      - ${HOME}/wger-data/static:/home/wger/static
+      - ${HOME}/wger-data/media:/home/wger/media
+    command: /home/wger/entrypoint.local.sh
+
+  celery_worker:
+    platform: linux/arm64
+    volumes:
+      - ./settings:/home/wger/src/settings
+      - ./wger/locale:/home/wger/src/wger/locale
+      - ${HOME}/wger-data/media:/home/wger/media
+
+  celery_beat:
+    platform: linux/arm64
+    volumes:
+      - ./settings:/home/wger/src/settings
+
+  nginx:
+    platform: linux/arm64
+    ports:
+      - "8000:80"
+    volumes:
+      - ${HOME}/wger-data/static:/wger/static:ro
+      - ${HOME}/wger-data/media:/wger/media:ro
+
+  db:
+    platform: linux/arm64
+    environment:
+      TZ: Asia/Taipei
+    volumes:
+      - ${HOME}/wger-data/postgres:/var/lib/postgresql/data/
+
+  cache:
+    platform: linux/arm64
+    volumes:
+      - ${HOME}/wger-data/cache:/data
+
+networks:
+  default:
+    name: wger_network

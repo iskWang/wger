@@ -75,6 +75,9 @@ else:
 # Timezone for this installation. Consult settings_global.py for more information
 TIME_ZONE = env.str('TIME_ZONE', 'Europe/Berlin')
 
+# Default language for this installation.
+LANGUAGE_CODE = env.str('LANGUAGE_CODE', LANGUAGE_CODE)
+
 # Django's secret key
 # Generate e.g. with: python -c "import secrets; print(secrets.token_urlsafe(50))" or https://djecrety.ir/
 SECRET_KEY = env.str('SECRET_KEY', '')
